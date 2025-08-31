@@ -1,0 +1,158 @@
+2025-08-08 16:22:56,542 - INFO - Parsing XML file: sample_data.xml
+2025-08-08 16:22:56,542 - INFO - Root element: Root
+2025-08-08 16:22:56,542 - INFO - Using 'transactionType' as record type (1 records)
+2025-08-08 16:22:56,542 - INFO - Extracted 1 records from XML
+2025-08-08 16:22:56,542 - INFO - Parsing XML file: sample_data.xml
+2025-08-08 16:22:56,542 - INFO - Root element: Root
+2025-08-08 16:22:56,542 - INFO - Extracted 0 records from XML
+2025-08-08 16:22:56,542 - WARNING - No data found in XML file
+2025-08-08 16:22:56,542 - INFO - Parsing XML file: sample_data.xml
+2025-08-08 16:22:56,542 - INFO - Root element: Root
+2025-08-08 16:22:56,543 - INFO - Extracted 0 records from XML
+2025-08-08 16:22:56,543 - WARNING - No data found in XML file
+2025-08-08 16:22:56,547 - INFO - Created sheet 'transactionType' with 1 records
+2025-08-08 16:22:56,547 - INFO - Created sheet 'cancelIndicator' with 1 records
+2025-08-08 16:22:56,548 - INFO - Created sheet 'mfgOrderName' with 1 records
+2025-08-08 16:22:56,548 - INFO - Created sheet 'factoryName' with 1 records
+2025-08-08 16:22:56,548 - INFO - Created sheet 'component_lot' with 1 records
+2025-08-08 16:22:56,549 - INFO - Created sheet 'qty' with 1 records
+2025-08-08 16:22:56,549 - INFO - Created sheet 'uom' with 1 records
+2025-08-08 16:22:56,550 - INFO - Created sheet 'step' with 1 records
+2025-08-08 16:22:56,550 - INFO - Created sheet 'CCFERPLineItem' with 1 records
+2025-08-08 16:22:56,550 - INFO - Created sheet 'CCFReservationNumber' with 1 records
+2025-08-08 16:22:56,551 - INFO - Created sheet 'ethdispatchlocation' with 1 records
+2025-08-08 16:22:56,551 - INFO - Created sheet 'product' with 1 records
+2025-08-08 16:22:56,551 - INFO - Created sheet 'component_brance' with 1 records
+2025-08-08 16:22:56,552 - INFO - Created sheet 'warehouseNumber' with 1 records
+2025-08-08 16:22:56,589 - INFO - Multi-sheet conversion completed: multi_sheet_output.xlsx
+2025-08-08 16:22:56,589 - INFO - Created 14 sheets
+2025-08-08 16:22:56,590 - INFO - Parsing XML file: sample_data.xml
+2025-08-08 16:22:56,590 - INFO - Root element: Root
+2025-08-08 16:22:56,590 - INFO - Extracted 0 records from XML
+2025-08-08 16:22:56,590 - WARNING - No data found in XML file
+2025-08-08 16:25:35,727 - INFO - Parsing XML file: sample_data.xml
+2025-08-08 16:25:35,728 - INFO - Root element: company
+2025-08-08 16:25:35,728 - INFO - Using 'employees' as record type (1 records)
+2025-08-08 16:25:35,728 - INFO - Extracted 1 records from XML
+2025-08-08 16:25:35,728 - INFO - Parsing XML file: sample_data.xml
+2025-08-08 16:25:35,728 - INFO - Root element: company
+2025-08-08 16:25:35,728 - INFO - Extracted 3 records from XML
+2025-08-08 16:25:35,751 - INFO - Basic conversion completed: sample_data.xml -> basic_output.xlsx
+2025-08-08 16:25:35,752 - INFO - Records: 3, Columns: 10
+2025-08-08 16:25:35,752 - INFO - Parsing XML file: sample_data.xml
+2025-08-08 16:25:35,752 - INFO - Root element: company
+2025-08-08 16:25:35,752 - INFO - Extracted 3 records from XML
+2025-08-08 16:25:35,760 - INFO - Formatted Excel file saved: formatted_output.xlsx
+2025-08-08 16:25:35,760 - INFO - Formatted conversion completed: sample_data.xml -> formatted_output.xlsx
+2025-08-08 16:25:35,761 - INFO - Records: 3, Columns: 10
+2025-08-08 16:25:35,763 - INFO - Created sheet 'employees' with 1 records
+2025-08-08 16:25:35,765 - INFO - Created sheet 'employee' with 3 records
+2025-08-08 16:25:35,765 - INFO - Created sheet 'personal_info' with 3 records
+2025-08-08 16:25:35,766 - INFO - Created sheet 'name' with 5 records
+2025-08-08 16:25:35,766 - INFO - Created sheet 'age' with 3 records
+2025-08-08 16:25:35,767 - INFO - Created sheet 'email' with 3 records
+2025-08-08 16:25:35,767 - INFO - Created sheet 'work_info' with 3 records
+2025-08-08 16:25:35,769 - INFO - Created sheet 'department' with 5 records
+2025-08-08 16:25:35,769 - INFO - Created sheet 'position' with 3 records
+2025-08-08 16:25:35,770 - INFO - Created sheet 'salary' with 3 records
+2025-08-08 16:25:35,771 - INFO - Created sheet 'hire_date' with 3 records
+2025-08-08 16:25:35,772 - INFO - Created sheet 'departments' with 1 records
+2025-08-08 16:25:35,772 - INFO - Created sheet 'budget' with 2 records
+2025-08-08 16:25:35,773 - INFO - Created sheet 'manager' with 2 records
+2025-08-08 16:25:35,820 - INFO - Multi-sheet conversion completed: multi_sheet_output.xlsx
+2025-08-08 16:25:35,820 - INFO - Created 14 sheets
+2025-08-08 16:25:35,820 - INFO - Parsing XML file: sample_data.xml
+2025-08-08 16:25:35,820 - INFO - Root element: company
+2025-08-08 16:25:35,820 - INFO - Extracted 5 records from XML
+2025-08-08 16:25:35,827 - INFO - Formatted Excel file saved: config_output.xlsx
+2025-08-08 16:25:35,827 - INFO - Formatted conversion completed: sample_data.xml -> config_output.xlsx
+2025-08-08 16:25:35,827 - INFO - Records: 5, Columns: 5
+2025-08-10 13:31:29,500 - INFO - Parsing XML file: sample_data.xml
+2025-08-10 13:31:29,500 - INFO - Root element: company
+2025-08-10 13:31:29,500 - INFO - Using 'employees' as record type (1 records)
+2025-08-10 13:31:29,500 - INFO - Extracted 1 records from XML
+2025-08-10 13:31:29,500 - INFO - Parsing XML file: sample_data.xml
+2025-08-10 13:31:29,500 - INFO - Root element: company
+2025-08-10 13:31:29,500 - INFO - Extracted 3 records from XML
+2025-08-10 13:31:29,509 - INFO - Basic conversion completed: sample_data.xml -> basic_output.xlsx
+2025-08-10 13:31:29,509 - INFO - Records: 3, Columns: 10
+2025-08-10 13:31:29,509 - INFO - Parsing XML file: sample_data.xml
+2025-08-10 13:31:29,509 - INFO - Root element: company
+2025-08-10 13:31:29,509 - INFO - Extracted 3 records from XML
+2025-08-10 13:31:29,520 - INFO - Formatted Excel file saved: formatted_output.xlsx
+2025-08-10 13:31:29,520 - INFO - Formatted conversion completed: sample_data.xml -> formatted_output.xlsx
+2025-08-10 13:31:29,520 - INFO - Records: 3, Columns: 10
+2025-08-10 13:31:29,524 - INFO - Created sheet 'employees' with 1 records
+2025-08-10 13:31:29,526 - INFO - Created sheet 'employee' with 3 records
+2025-08-10 13:31:29,527 - INFO - Created sheet 'personal_info' with 3 records
+2025-08-10 13:31:29,528 - INFO - Created sheet 'name' with 5 records
+2025-08-10 13:31:29,529 - INFO - Created sheet 'age' with 3 records
+2025-08-10 13:31:29,529 - INFO - Created sheet 'email' with 3 records
+2025-08-10 13:31:29,530 - INFO - Created sheet 'work_info' with 3 records
+2025-08-10 13:31:29,531 - INFO - Created sheet 'department' with 5 records
+2025-08-10 13:31:29,531 - INFO - Created sheet 'position' with 3 records
+2025-08-10 13:31:29,532 - INFO - Created sheet 'salary' with 3 records
+2025-08-10 13:31:29,532 - INFO - Created sheet 'hire_date' with 3 records
+2025-08-10 13:31:29,533 - INFO - Created sheet 'departments' with 1 records
+2025-08-10 13:31:29,533 - INFO - Created sheet 'budget' with 2 records
+2025-08-10 13:31:29,534 - INFO - Created sheet 'manager' with 2 records
+2025-08-10 13:31:29,543 - INFO - Multi-sheet conversion completed: multi_sheet_output.xlsx
+2025-08-10 13:31:29,543 - INFO - Created 14 sheets
+2025-08-10 13:31:29,543 - INFO - Parsing XML file: sample_data.xml
+2025-08-10 13:31:29,543 - INFO - Root element: company
+2025-08-10 13:31:29,543 - INFO - Extracted 5 records from XML
+2025-08-10 13:31:29,547 - INFO - Formatted Excel file saved: config_output.xlsx
+2025-08-10 13:31:29,547 - INFO - Formatted conversion completed: sample_data.xml -> config_output.xlsx
+2025-08-10 13:31:29,547 - INFO - Records: 5, Columns: 5
+2025-08-10 13:46:44,223 - INFO - Parsing XML file: sample_data.xml
+2025-08-10 13:46:44,224 - INFO - Root element: LogPolicies
+2025-08-10 13:46:44,224 - INFO - Extracted 2 records from XML
+2025-08-10 13:46:44,224 - INFO - Parsing XML file: sample_data.xml
+2025-08-10 13:46:44,224 - INFO - Root element: LogPolicies
+2025-08-10 13:46:44,224 - INFO - Extracted 0 records from XML
+2025-08-10 13:46:44,224 - WARNING - No data found in XML file
+2025-08-10 13:46:44,224 - INFO - Parsing XML file: sample_data.xml
+2025-08-10 13:46:44,224 - INFO - Root element: LogPolicies
+2025-08-10 13:46:44,224 - INFO - Extracted 0 records from XML
+2025-08-10 13:46:44,224 - WARNING - No data found in XML file
+2025-08-10 13:46:44,233 - INFO - Created sheet 'LogPolicy' with 2 records
+2025-08-10 13:46:44,233 - INFO - Created sheet 'Name' with 2 records
+2025-08-10 13:46:44,238 - INFO - Created sheet 'MaskPolicy' with 2 records
+2025-08-10 13:46:44,239 - INFO - Created sheet 'MaskChar' with 2 records
+2025-08-10 13:46:44,239 - INFO - Created sheet 'MaskHeader' with 2 records
+2025-08-10 13:46:44,240 - INFO - Created sheet 'HeaderName' with 4 records
+2025-08-10 13:46:44,240 - INFO - Created sheet 'MaskQueryString' with 2 records
+2025-08-10 13:46:44,240 - INFO - Created sheet 'Parameters' with 2 records
+2025-08-10 13:46:44,241 - INFO - Created sheet 'ParamName' with 4 records
+2025-08-10 13:46:44,242 - INFO - Created sheet 'PropertiesMaskFields' with 2 records
+2025-08-10 13:46:44,243 - INFO - Created sheet 'PropertyToMask' with 4 records
+2025-08-10 13:46:44,243 - INFO - Created sheet 'PropertyKey' with 8 records
+2025-08-10 13:46:44,244 - INFO - Created sheet 'RemoveField' with 14 records
+2025-08-10 13:46:44,245 - INFO - Created sheet 'StartIndex' with 24 records
+2025-08-10 13:46:44,245 - INFO - Created sheet 'EndIndex' with 24 records
+2025-08-10 13:46:44,246 - INFO - Created sheet 'LengthOfClearAtStart' with 20 records
+2025-08-10 13:46:44,246 - INFO - Created sheet 'LengthOfClearAtEnd' with 20 records
+2025-08-10 13:46:44,248 - INFO - Created sheet 'XMLMaskFields' with 2 records
+2025-08-10 13:46:44,249 - INFO - Created sheet 'XMLMaskField' with 4 records
+2025-08-10 13:46:44,250 - INFO - Created sheet 'MaskFieldPath' with 10 records
+2025-08-10 13:46:44,251 - INFO - Created sheet 'JSONMaskFields' with 2 records
+2025-08-10 13:46:44,252 - INFO - Created sheet 'JSONMaskField' with 6 records
+2025-08-10 13:46:44,254 - INFO - Created sheet 'TextPayLoadMask' with 2 records
+2025-08-10 13:46:44,255 - INFO - Created sheet 'MaskText' with 6 records
+2025-08-10 13:46:44,255 - INFO - Created sheet 'LineNumber' with 8 records
+2025-08-10 13:46:44,256 - INFO - Created sheet 'StartsWith' with 4 records
+2025-08-10 13:46:44,256 - INFO - Created sheet 'Regex' with 4 records
+2025-08-10 13:46:44,258 - INFO - Created sheet 'SelectiveLogPolicy' with 2 records
+2025-08-10 13:46:44,259 - INFO - Created sheet 'PropertySelectiveLogFields' with 2 records
+2025-08-10 13:46:44,259 - INFO - Created sheet 'XMLSelectiveLogFields' with 2 records
+2025-08-10 13:46:44,260 - INFO - Created sheet 'FieldPath' with 8 records
+2025-08-10 13:46:44,260 - INFO - Created sheet 'JSONSelectiveLogFields' with 2 records
+2025-08-10 13:46:44,262 - INFO - Created sheet 'TextSelectiveLog' with 2 records
+2025-08-10 13:46:44,264 - INFO - Created sheet 'TextToLog' with 4 records
+2025-08-10 13:46:44,265 - INFO - Created sheet 'Prefix' with 2 records
+2025-08-10 13:46:44,287 - INFO - Multi-sheet conversion completed: multi_sheet_output.xlsx
+2025-08-10 13:46:44,287 - INFO - Created 35 sheets
+2025-08-10 13:46:44,287 - INFO - Parsing XML file: sample_data.xml
+2025-08-10 13:46:44,287 - INFO - Root element: LogPolicies
+2025-08-10 13:46:44,287 - INFO - Extracted 0 records from XML
+2025-08-10 13:46:44,287 - WARNING - No data found in XML file

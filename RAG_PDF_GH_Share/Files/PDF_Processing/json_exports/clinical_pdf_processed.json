@@ -1,0 +1,3052 @@
+[
+  {
+    "id": "Content_0",
+    "type": "Header",
+    "text": "Clin Orthop Relat Res (2011) 469:200–208 DOI 10.1007/s11999-010-1331-7",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 1,
+      "element_id": "f0f20ecab24b78aba23e6b6b43d9f416",
+      "coordinates": "CoordinatesMetadata(points=((141.73222222222222, 92.13305388888891), (141.73222222222222, 147.46568405555567), (560.4447234999999, 147.46568405555567), (560.4447234999999, 92.13305388888891)), system=<unstructured.documents.coordinates.PixelSpace object at 0x31669e1b0>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.642300",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf",
+      "detection_class_prob": 0.7746543288230896
+    }
+  },
+  {
+    "id": "Content_1",
+    "type": "Header",
+    "text": "CLINICAL RESEARCH",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 1,
+      "element_id": "08fe134aa059d81533bf73b65d9671e1",
+      "coordinates": "CoordinatesMetadata(points=((157.14654541015625, 183.66671722222222), (157.14654541015625, 209.95727277777783), (471.7396240234375, 209.95727277777783), (471.7396240234375, 183.66671722222222)), system=<unstructured.documents.coordinates.PixelSpace object at 0x31669f4d0>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.643558",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf",
+      "detection_class_prob": 0.4900120794773102
+    }
+  },
+  {
+    "id": "Content_2",
+    "type": "Title",
+    "text": "Minimally Invasive versus Classic Procedures in Total Hip Arthroplasty",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 1,
+      "element_id": "e399322f8d4a29cfe4ddcdda81061470",
+      "coordinates": "CoordinatesMetadata(points=((141.73222222222222, 296.4521152777779), (141.73222222222222, 390.4954574166668), (1286.257080078125, 390.4954574166668), (1286.257080078125, 296.4521152777779)), system=<unstructured.documents.coordinates.PixelSpace object at 0x31669e330>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.643571",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf",
+      "detection_class_prob": 0.634199857711792
+    }
+  },
+  {
+    "id": "Content_3",
+    "type": "Title",
+    "text": "A Double-blind Randomized Controlled Trial",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 1,
+      "element_id": "07b881b16a2b1c8af4806919dc15b8c4",
+      "coordinates": "CoordinatesMetadata(points=((141.73222222222222, 418.0085986111111), (141.73222222222222, 451.2172097222222), (801.4595947265625, 451.2172097222222), (801.4595947265625, 418.0085986111111)), system=<unstructured.documents.coordinates.PixelSpace object at 0x31669e060>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.643579",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf",
+      "detection_class_prob": 0.7726337909698486
+    }
+  },
+  {
+    "id": "Content_4",
+    "type": "Title",
+    "text": "Jon H. M. Goosen MD, PhD, Boudewijn J. Kollen PhD, Rene´ M. Castelein MD, PhD, Bart M. Kuipers MD, Cees C. Verheyen MD, PhD",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 1,
+      "element_id": "4dd715954e6421bda1313db6f8b4d4e5",
+      "coordinates": "CoordinatesMetadata(points=((138.1398468017578, 504.2984250000002), (138.1398468017578, 601.1044557222224), (816.0563379999998, 601.1044557222224), (816.0563379999998, 504.2984250000002)), system=<unstructured.documents.coordinates.PixelSpace object at 0x31669f470>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.643586",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf",
+      "detection_class_prob": 0.7593086361885071
+    }
+  },
+  {
+    "id": "Content_5",
+    "type": "NarrativeText",
+    "text": "Received: 12 November 2009/ Accepted: 17 March 2010/Published online: 30 March 2010 © The Author(s) 2010. This article is published with open access at Springerlink.com",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 1,
+      "element_id": "2dfc085b9d940915455ecae33d371a3e",
+      "coordinates": "CoordinatesMetadata(points=((132.23651123046875, 678.4319427777777), (132.23651123046875, 729.7257119999999), (1052.776123046875, 729.7257119999999), (1052.776123046875, 678.4319427777777)), system=<unstructured.documents.coordinates.PixelSpace object at 0x31669e1e0>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.643597",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf",
+      "detection_class_prob": 0.887232780456543
+    }
+  },
+  {
+    "id": "Content_6",
+    "type": "Title",
+    "text": "Abstract",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 1,
+      "element_id": "d9505c4a233eab298a0222e681f7c998",
+      "coordinates": "CoordinatesMetadata(points=((141.73222222222222, 784.6134249999999), (141.73222222222222, 812.2873138888888), (245.87356567382812, 812.2873138888888), (245.87356567382812, 784.6134249999999)), system=<unstructured.documents.coordinates.PixelSpace object at 0x31669e3c0>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.643605",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf",
+      "detection_class_prob": 0.8259068727493286
+    }
+  },
+  {
+    "id": "Content_7",
+    "type": "NarrativeText",
+    "text": "Background For total hip arthroplasty (THA), minimally invasive surgery (MIS) uses a smaller incision and less muscle dissection than the classic approach (CLASS), and may lead to faster rehabilitation.",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 1,
+      "element_id": "6de8cc5c8a019fbbf9da9e5ee6300b5b",
+      "coordinates": "CoordinatesMetadata(points=((141.31411743164062, 819.1006253333331), (141.31411743164062, 950.883684222222), (809.4143676757812, 950.883684222222), (809.4143676757812, 819.1006253333331)), system=<unstructured.documents.coordinates.PixelSpace object at 0x31669de20>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.643616",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf",
+      "detection_class_prob": 0.9243521690368652
+    }
+  },
+  {
+    "id": "Content_8",
+    "type": "NarrativeText",
+    "text": "procedures. MIS incisions were extended at the skin level to 18 cm at the end of the procedure. The primary end point was the Harris hip score (HHS) at 6 weeks postop- eratively. Patient-centered questionnaires were obtained preoperatively and after 6 weeks and 1 year.",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 1,
+      "element_id": "a90ecd59d97ba37ca029d26c3a069cf7",
+      "coordinates": "CoordinatesMetadata(points=((849.6066284179688, 784.9372094999995), (849.6066284179688, 950.8753820555548), (1516.100830078125, 950.8753820555548), (1516.100830078125, 784.9372094999995)), system=<unstructured.documents.coordinates.PixelSpace object at 0x31669ffe0>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.643623",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf",
+      "detection_class_prob": 0.9436217546463013
+    }
+  },
+  {
+    "id": "Content_9",
+    "type": "NarrativeText",
+    "text": "Questions/purposes Does minimally invasive hip arthroplasty result in superior clinical outcomes? Patients and Methods In this double-blind randomized controlled trial, 120 consecutive primary noncemented THAs in 120 patients were assigned to one of two groups (MIS or CLASS). The randomization sequence was strat- iﬁed for two groups of surgeons, ie, those using a posterolateral approach (PL-CLASS or PL-MIS) and those using an anterolateral approach (AL-CLASS or AL-MIS). Length of the incisions was 18 cm for the CLASS",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 1,
+      "element_id": "e9726c5ec3f293d2a43f74c2c023bf05",
+      "coordinates": "CoordinatesMetadata(points=((141.73222222222222, 957.5226501666664), (141.73222222222222, 1296.8598757222217), (806.7997436523438, 1296.8598757222217), (806.7997436523438, 957.5226501666664)), system=<unstructured.documents.coordinates.PixelSpace object at 0x31669f320>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.643629",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf",
+      "detection_class_prob": 0.945115327835083
+    }
+  },
+  {
+    "id": "Content_10",
+    "type": "NarrativeText",
+    "text": "Results For the patients in the MIS group (average 7.8 cm incision length), statistically signiﬁcant increased mean HHSs were seen compared with the CLASS group at 6 weeks and 1 year. This difference was small and mainly caused by the favorable results of the PL-MIS. In the MIS group, surgical time was longer. A learning curve was observed based on operation time and complication rate. Although not statistically signiﬁcant, the perioperative complication rate was rather high in the (anterolateral) MIS group.",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 1,
+      "element_id": "0fe6fecf9c1c8d53341dfbc3d88fbf11",
+      "coordinates": "CoordinatesMetadata(points=((850.3913319444446, 957.5143479999992), (850.3913319444446, 1296.8515735555545), (1514.5196533203125, 1296.8515735555545), (1514.5196533203125, 957.5143479999992)), system=<unstructured.documents.coordinates.PixelSpace object at 0x31669e900>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.643636",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf",
+      "detection_class_prob": 0.9164521098136902
+    }
+  },
+  {
+    "id": "Content_11",
+    "type": "NarrativeText",
+    "text": "Each author certiﬁes that he or she has no commercial associations (eg, consultancies, stock ownership, equity interest, patent/licensing arrangements, etc) that might pose a conﬂict of interest in connection with the submitted article.",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 1,
+      "element_id": "a846a8f4b612eea9483a3911caf21459",
+      "coordinates": "CoordinatesMetadata(points=((141.73222222222222, 1381.109165), (141.73222222222222, 1487.6250073333335), (803.0986422222218, 1487.6250073333335), (803.0986422222218, 1381.109165)), system=<unstructured.documents.coordinates.PixelSpace object at 0x31669d700>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.643643",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf",
+      "detection_class_prob": 0.869498610496521
+    }
+  },
+  {
+    "id": "Content_12",
+    "type": "NarrativeText",
+    "text": "Each author certiﬁes that his or her institution approved the human protocol for this investigation, that all investigations were conducted in conformity with ethical principles of research, and that informed consent for participation in the study was obtained.",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 1,
+      "element_id": "a2c2970f4c79eb228c0b97371a4cfb13",
+      "coordinates": "CoordinatesMetadata(points=((141.16268920898438, 1491.819118611111), (141.16268920898438, 1601.253662109375), (803.7518310546875, 1601.253662109375), (803.7518310546875, 1491.819118611111)), system=<unstructured.documents.coordinates.PixelSpace object at 0x31669d0d0>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.643649",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf",
+      "detection_class_prob": 0.8479357361793518
+    }
+  },
+  {
+    "id": "Content_13",
+    "type": "NarrativeText",
+    "text": "This work was performed at Isala Clinics, Zwolle, The Netherlands.",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 1,
+      "element_id": "f42a000638a9f5f4f70c99916c72ffe1",
+      "coordinates": "CoordinatesMetadata(points=((141.73222222222222, 1602.5290722222223), (141.73222222222222, 1626.05185), (801.1250811666665, 1626.05185), (801.1250811666665, 1602.5290722222223)), system=<unstructured.documents.coordinates.PixelSpace object at 0x31669ef30>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.643656",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf",
+      "detection_class_prob": 0.286117821931839
+    }
+  },
+  {
+    "id": "Content_14",
+    "type": "NarrativeText",
+    "text": "Conclusions The minimal invasive approach in THA did not show a clinically relevant superior outcome in the ﬁrst postoperative year.",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 1,
+      "element_id": "a5dfe4630bdb90506572663574accb9e",
+      "coordinates": "CoordinatesMetadata(points=((850.3913319444446, 1303.490539499999), (850.3913319444446, 1400.6286568888877), (1518.7781982421875, 1400.6286568888877), (1518.7781982421875, 1303.490539499999)), system=<unstructured.documents.coordinates.PixelSpace object at 0x31669c470>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.643662",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf",
+      "detection_class_prob": 0.9159184694290161
+    }
+  },
+  {
+    "id": "Content_15",
+    "type": "NarrativeText",
+    "text": "Level of Evidence Level I, therapeutic study. See Guidelines for Authors for a complete description of levels of evidence.",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 1,
+      "element_id": "5dbd11abcdde8c44877cffd9ac4e3ea7",
+      "coordinates": "CoordinatesMetadata(points=((850.3913319444446, 1407.267622833332), (850.3913319444446, 1504.4057402222209), (1516.6583251953125, 1504.4057402222209), (1516.6583251953125, 1407.267622833332)), system=<unstructured.documents.coordinates.PixelSpace object at 0x31669d1c0>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.643668",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf",
+      "detection_class_prob": 0.9197188019752502
+    }
+  },
+  {
+    "id": "Content_16",
+    "type": "Title",
+    "text": "Introduction",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 1,
+      "element_id": "ee27525dda50ed66a0ab7b3f426f6587",
+      "coordinates": "CoordinatesMetadata(points=((850.3913319444446, 1580.0218742222207), (850.3913319444446, 1608.10498046875), (1001.8939208984375, 1608.10498046875), (1001.8939208984375, 1580.0218742222207)), system=<unstructured.documents.coordinates.PixelSpace object at 0x31669ef60>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.643675",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf",
+      "detection_class_prob": 0.834265947341919
+    }
+  },
+  {
+    "id": "Content_17",
+    "type": "NarrativeText",
+    "text": "J. H. M. Goosen (&), B. M. Kuipers, C. C. Verheyen Department of Orthopaedic Surgery and Traumatology, Isala Clinics, PO Box 10500, 8000 GM Zwolle, The Netherlands e-mail: j.h.m.goosen@isala.nl",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 1,
+      "element_id": "b09a4ce565a40270d4dbf61a9f4f9160",
+      "coordinates": "CoordinatesMetadata(points=((139.7083740234375, 1655.3776970555557), (139.7083740234375, 1766.9979821666666), (760.9951782226562, 1766.9979821666666), (760.9951782226562, 1655.3776970555557)), system=<unstructured.documents.coordinates.PixelSpace object at 0x31669f410>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.643681",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf",
+      "detection_class_prob": 0.8738376498222351
+    }
+  },
+  {
+    "id": "Content_18",
+    "type": "Title",
+    "text": "B. J. Kollen",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 1,
+      "element_id": "7e5b3aba75e857cea4e7602475d9b850",
+      "coordinates": "CoordinatesMetadata(points=((140.787109375, 1798.7513798888888), (140.787109375, 1822.3790283203125), (260.5169982910156, 1822.3790283203125), (260.5169982910156, 1798.7513798888888)), system=<unstructured.documents.coordinates.PixelSpace object at 0x31669cd70>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.643688",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf",
+      "detection_class_prob": 0.6849456429481506
+    }
+  },
+  {
+    "id": "Content_19",
+    "type": "NarrativeText",
+    "text": "Department of Epidemiology, Isala Academy, Isala Clinics, Zwolle, The Netherlands",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 1,
+      "element_id": "e2378171664f68e801c7a75e9b5a2f46",
+      "coordinates": "CoordinatesMetadata(points=((139.0669708251953, 1826.4682689444444), (139.0669708251953, 1877.5503331666666), (725.1968994140625, 1877.5503331666666), (725.1968994140625, 1826.4682689444444)), system=<unstructured.documents.coordinates.PixelSpace object at 0x31669f440>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.643694",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf",
+      "detection_class_prob": 0.8909488320350647
+    }
+  },
+  {
+    "id": "Content_20",
+    "type": "Title",
+    "text": "R. M. Castelein",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 1,
+      "element_id": "eaadbcf4a762663709b4667d0120282d",
+      "coordinates": "CoordinatesMetadata(points=((141.50759887695312, 1908.7403564453125), (141.50759887695312, 1932.885009765625), (296.658935546875, 1932.885009765625), (296.658935546875, 1908.7403564453125)), system=<unstructured.documents.coordinates.PixelSpace object at 0x31669f290>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.643700",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf",
+      "detection_class_prob": 0.4241044521331787
+    }
+  },
+  {
+    "id": "Content_21",
+    "type": "NarrativeText",
+    "text": "Department of Orthopaedic Surgery, University Medical Center Utrecht, Utrecht, The Netherlands",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 1,
+      "element_id": "54ab5c377ed3152907693ba6c66ea124",
+      "coordinates": "CoordinatesMetadata(points=((137.67291259765625, 1937.0206199444444), (137.67291259765625, 1988.57861328125), (760.822509765625, 1988.57861328125), (760.822509765625, 1937.0206199444444)), system=<unstructured.documents.coordinates.PixelSpace object at 0x31669c230>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.643707",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf",
+      "detection_class_prob": 0.8991188406944275
+    }
+  },
+  {
+    "id": "Content_22",
+    "type": "NarrativeText",
+    "text": "After the introduction of MIS (incision length 10–12 cm or less [8, 12]) in THA, a debate started worldwide regarding the possible clinical beneﬁts of this approach as compared with the classic approaches (CLASS) [8, 12]. The rationale for MIS is a minimized tissue dissection, resulting in reduced blood loss, pain, hospital stay, and faster rehabil- itation [15]. Compared with the classic approach, the ﬁrst retrospective studies showed a greater perioperative com- plication rate in the absence of clinical improvements in the THAs performed with a posterolateral MIS approach",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 1,
+      "element_id": "8d926c8b2af2bec2c82e52b4fe7cbfd2",
+      "coordinates": "CoordinatesMetadata(points=((850.2989501953125, 1649.6438438888877), (850.2989501953125, 1988.6489827777766), (1516.0318603515625, 1988.6489827777766), (1516.0318603515625, 1649.6438438888877)), system=<unstructured.documents.coordinates.PixelSpace object at 0x31669fa40>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.643713",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf",
+      "detection_class_prob": 0.9538639783859253
+    }
+  },
+  {
+    "id": "Content_23",
+    "type": "Text",
+    "text": "123",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 1,
+      "element_id": "45c71e35e823d7f14e43aba7661dd741",
+      "coordinates": "CoordinatesMetadata(points=((145.66916666666665, 2028.8822222222223), (145.66916666666665, 2070.393333333333), (256.2962777777778, 2070.393333333333), (256.2962777777778, 2028.8822222222223)), system=<unstructured.documents.coordinates.PixelSpace object at 0x31669cbf0>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.643720",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf"
+    }
+  },
+  {
+    "id": "Content_24",
+    "type": "PageBreak",
+    "text": "",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": null,
+      "element_id": "59e6fb17b3f7c30871a3f571919a6dc1",
+      "coordinates": null,
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.643728",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf"
+    }
+  },
+  {
+    "id": "Content_25",
+    "type": "Header",
+    "text": "Volume 469, Number 1, January 2011",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 2,
+      "element_id": "bf93a784efd55db92b057b49305b9e27",
+      "coordinates": "CoordinatesMetadata(points=((141.73222222222222, 92.60527611111102), (141.73222222222222, 116.43669891357422), (513.1874629444444, 116.43669891357422), (513.1874629444444, 92.60527611111102)), system=<unstructured.documents.coordinates.PixelSpace object at 0x31669cbc0>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.643734",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf",
+      "detection_class_prob": 0.9154123663902283
+    }
+  },
+  {
+    "id": "Content_26",
+    "type": "NarrativeText",
+    "text": "[19, 23, 29]. Randomized trials showed conﬂicting results [3, 6, 16, 20]. However, these nonblinded studies suffered from selection, conﬁrmation, and personal bias. Dorr et al. [8] performed the ﬁrst double-blind, randomized controlled trial using a sham-incision strategy. Because of the rela- tively small study population, the possible beneﬁts of MIS over the classic approach could not be established.",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 2,
+      "element_id": "e2b3820c78b55f2f603202a6ca709671",
+      "coordinates": "CoordinatesMetadata(points=((138.99948120117188, 162.42606722222206), (138.99948120117188, 397.6541227777782), (805.0706176757812, 397.6541227777782), (805.0706176757812, 162.42606722222206)), system=<unstructured.documents.coordinates.PixelSpace object at 0x31669dca0>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.643740",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf",
+      "detection_class_prob": 0.9574537873268127
+    }
+  },
+  {
+    "id": "Content_27",
+    "type": "NarrativeText",
+    "text": "To contribute to a better understanding of the effects of this minimally invasive THA on clinical and other parameters, we conducted a double-blind, randomized controlled trial. We attempted to eliminate bias by blinding investigators and patients from group allocation by using a sham-incision strategy. In this study we compared the MIS and CLASS approaches with regard to the following ﬁve issues: (1) Can a clinically signiﬁcant difference in clinical outcome between these two approaches be detected at 6 weeks and 1 year after surgery? (2) Does MIS result in a greater incidence of complications than CLASS? (3) Is there a difference between approaches in perioperative factors such as operative time, blood loss, or tissue injury? (4) Is there a difference between approaches in thigh cir- cumference and body mass index (BMI) for the perioperative and clinical outcomes? (5) Are there differ- ences between groups with respect to the radiographic measures?",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 2,
+      "element_id": "78fde4aafe38eafa947dfcbf4cfb9b64",
+      "coordinates": "CoordinatesMetadata(points=((139.18380737304688, 404.62517538888926), (139.18380737304688, 1020.3166227777785), (807.3092041015625, 1020.3166227777785), (807.3092041015625, 404.62517538888926)), system=<unstructured.documents.coordinates.PixelSpace object at 0x31669c440>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.643747",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf",
+      "detection_class_prob": 0.9448230862617493
+    }
+  },
+  {
+    "id": "Content_28",
+    "type": "Title",
+    "text": "Patients and Methods",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 2,
+      "element_id": "d3649767f938d4b7ff865508c7746862",
+      "coordinates": "CoordinatesMetadata(points=((139.0350341796875, 1096.0904979444451), (139.0350341796875, 1123.7643868333341), (406.3758239746094, 1123.7643868333341), (406.3758239746094, 1096.0904979444451)), system=<unstructured.documents.coordinates.PixelSpace object at 0x31669d340>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.643753",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf",
+      "detection_class_prob": 0.8534092903137207
+    }
+  },
+  {
+    "id": "Content_29",
+    "type": "NarrativeText",
+    "text": "Recruitment for this single-center double-blind block-ran- domized controlled trial took place between January 2005 and November 2007. Patients eligible for THA were enrolled in the study after approval from our institutional medical ethics committee. We excluded patients with a BMI greater than 30 kg/m2, previous surgery of the ipsi- lateral hip, or age older than 75 years. After obtaining informed consent, patients were allocated (envelopes) to one of the two operations (MIS or CLASS) based on a stratiﬁed randomization scheme of two groups of surgeons, ie, an anterior approach group and a posterior approach group.",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 2,
+      "element_id": "edb3e85d70a69b8f44d18254618d42e1",
+      "coordinates": "CoordinatesMetadata(points=((139.08544921875, 1165.5547264444454), (139.08544921875, 1573.7166227777777), (807.5365600585938, 1573.7166227777777), (807.5365600585938, 1165.5547264444454)), system=<unstructured.documents.coordinates.PixelSpace object at 0x31669cd40>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.643760",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf",
+      "detection_class_prob": 0.9527972936630249
+    }
+  },
+  {
+    "id": "Content_30",
+    "type": "NarrativeText",
+    "text": "Six orthopaedic surgeons (CCPM, AKM, JJR, NJAT, CvE and AJMJ), each of whom had done more than 1000 primary THAs using the classic approach before the study, performed the operations. All participating surgeons attended a cadaveric course on MIS. Three of them per- formed the THA solely using the modiﬁed anterolateral- MIS (AL-MIS) or anterolateral-CLASS (AL-CLASS), in which ‘‘anterolateral’’ refers to approaching the hip ante- riorly from the greater trochanter according to the guidelines of Frndak et al. [9]. The other three surgeons used only the posterolateral-MIS (PL-MIS) or posterolat- eral-CLASS (PL-CLASS) procedures, approaching the hip",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 2,
+      "element_id": "e8d747c611e75828557ae2cf07db77ef",
+      "coordinates": "CoordinatesMetadata(points=((141.73372211111106, 1580.6876753888887), (141.73372211111106, 1988.8249561111109), (807.517578125, 1988.8249561111109), (807.517578125, 1580.6876753888887)), system=<unstructured.documents.coordinates.PixelSpace object at 0x31669c9e0>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.643766",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf",
+      "detection_class_prob": 0.9528952836990356
+    }
+  },
+  {
+    "id": "Content_31",
+    "type": "Text",
+    "text": "Minimally Invasive versus Classic Procedures",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 2,
+      "element_id": "c92ec9bb5ca153def0db64ae72543348",
+      "coordinates": "CoordinatesMetadata(points=((999.5255980555553, 92.60527611111102), (999.5255980555553, 116.12805388888887), (1443.2757439999998, 116.12805388888887), (1443.2757439999998, 92.60527611111102)), system=<unstructured.documents.coordinates.PixelSpace object at 0x31669e360>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.643772",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf"
+    }
+  },
+  {
+    "id": "Content_32",
+    "type": "Header",
+    "text": "201",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 2,
+      "element_id": "486b08f359ff7a9c989def2eaafafdea",
+      "coordinates": "CoordinatesMetadata(points=((1475.68603515625, 92.60527611111102), (1475.68603515625, 116.12805388888887), (1512.2373046875, 116.12805388888887), (1512.2373046875, 92.60527611111102)), system=<unstructured.documents.coordinates.PixelSpace object at 0x31669f7d0>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.643779",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf",
+      "detection_class_prob": 0.2591943144798279
+    }
+  },
+  {
+    "id": "Content_33",
+    "type": "NarrativeText",
+    "text": "posteriorly from the greater trochanter according to the criteria of Gibson [10]. The MIS procedures are described as a small-incision technique in which the quantitative skin and muscle dissection of the gluteus muscles has been reduced with respect to the classic approach [15]. Specially designed retractors and instruments were used. Otherwise, there are no fundamental technical differences between the MIS and the CLASS.",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 2,
+      "element_id": "e95b21b11e1a13d8225da6964b383917",
+      "coordinates": "CoordinatesMetadata(points=((850.3955992222222, 162.41747416666624), (850.3955992222222, 432.29047122222255), (1516.0718994140625, 432.29047122222255), (1516.0718994140625, 162.41747416666624)), system=<unstructured.documents.coordinates.PixelSpace object at 0x31669eff0>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.643786",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf",
+      "detection_class_prob": 0.9553354978561401
+    }
+  },
+  {
+    "id": "Content_34",
+    "type": "NarrativeText",
+    "text": "Withdrawal of a patient for any reason or any operation (including revision) leading to a new incision of the wound area resulted in premature unblinding of the patient and exclusion from the study.",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 2,
+      "element_id": "a99dbd9c5af6f856cbcc679724e948c5",
+      "coordinates": "CoordinatesMetadata(points=((850.3955992222222, 439.10378266666675), (850.3955992222222, 570.5547548888893), (1516.65576171875, 570.5547548888893), (1516.65576171875, 439.10378266666675)), system=<unstructured.documents.coordinates.PixelSpace object at 0x31669cb60>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.643794",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf",
+      "detection_class_prob": 0.9367682337760925
+    }
+  },
+  {
+    "id": "Content_35",
+    "type": "NarrativeText",
+    "text": "When a patient was included, two instrument sets were available on standby. The corresponding instrument set (MIS or CLASS) was selected and opened based on group allocation. Next, the maximal groin circumference was obtained using a tape measure. After introducing anesthe- sia, skin disinfectant, and sterile draping, an 18-cm sterile curved ruler was placed on the greater trochanter. For MIS, the surgeon chose the length of the incision, usually the central part of the drawn line somewhere between 5 and 10 cm. After performing the skin incision, a ﬁrst set of instant pictures was taken.",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 2,
+      "element_id": "04d3f3739003ea14df98b285533dd706",
+      "coordinates": "CoordinatesMetadata(points=((850.3955992222222, 577.5258075000004), (850.3955992222222, 952.0838012695312), (1517.2103271484375, 952.0838012695312), (1517.2103271484375, 577.5258075000004)), system=<unstructured.documents.coordinates.PixelSpace object at 0x31669e930>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.643800",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf",
+      "detection_class_prob": 0.9543309807777405
+    }
+  },
+  {
+    "id": "Content_36",
+    "type": "NarrativeText",
+    "text": "All procedures were performed using a Bi-Metric por- ous-coated uncemented stem and a metal-metal Magnum femoral head and acetabular shell (Biomet, Warsaw, IN). After wound closure, a second set of two instant pictures of the incision was taken, one in ﬂexion and one in extension. Next, the skin incision with a thin layer of subcutaneous tissue was extended to 18 cm following the line drawn preoperatively and the skin was closed with staples. Sur- gical time, intraoperative blood loss, extension of the wound, and any adverse events were recorded on a stan- dardized form and placed, with the obtained pictures, in a sealed opaque envelope. Systemic prophylactic antibiotics (2 g cefazolin intravenously preoperatively) and pharma- cologic thromboprophylaxis (2.5 mg/0.5 mL fondaparinux subcutaneously up to 5 weeks postoperatively) were administered. A high-vacuum wound drain was used in all patients during the ﬁrst 2 postoperative days. All patients received a standard dose of indomethacin (100 mg per day) during their hospital stay as a periarticular ossiﬁcation prophylaxis. The standard length of hospital stay was 5 days for all patients.",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 2,
+      "element_id": "794408062449d0c91d704a5c37695de6",
+      "coordinates": "CoordinatesMetadata(points=((850.3955992222222, 957.989199333334), (850.3955992222222, 1677.4577300555557), (1517.3646240234375, 1677.4577300555557), (1517.3646240234375, 957.989199333334)), system=<unstructured.documents.coordinates.PixelSpace object at 0x31669cb30>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.643806",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf",
+      "detection_class_prob": 0.9458866715431213
+    }
+  },
+  {
+    "id": "Content_37",
+    "type": "NarrativeText",
+    "text": "All data were collected at baseline and prospectively (during hospital stay and 1-year followup) by an investi- gator (BMK) who had not been involved in the patients’ care or surgery and was blinded to group allocation. The data were analyzed by two research members (JHG, BJK) who were not involved in the clinical procedures.",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 2,
+      "element_id": "9144249de0b70f97353f06cb6bec3f65",
+      "coordinates": "CoordinatesMetadata(points=((850.3955992222222, 1684.4287826666666), (850.3955992222222, 1885.011896722222), (1516.8792724609375, 1885.011896722222), (1516.8792724609375, 1684.4287826666666)), system=<unstructured.documents.coordinates.PixelSpace object at 0x31669c920>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.643813",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf",
+      "detection_class_prob": 0.9542743563652039
+    }
+  },
+  {
+    "id": "Content_38",
+    "type": "NarrativeText",
+    "text": "Preoperatively, demographics, baseline hemoglobin, and tissue damage parameters like myoglobin and creatinine kinase (CK) were analyzed [17]. Baseline preoperative",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 2,
+      "element_id": "e6f15a0853add7d25e2ff3020bcc9fae",
+      "coordinates": "CoordinatesMetadata(points=((850.3955992222222, 1891.9829493333332), (850.3955992222222, 1988.7889800555556), (1518.9935302734375, 1988.7889800555556), (1518.9935302734375, 1891.9829493333332)), system=<unstructured.documents.coordinates.PixelSpace object at 0x31669c530>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.643818",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf",
+      "detection_class_prob": 0.9291532635688782
+    }
+  },
+  {
+    "id": "Content_39",
+    "type": "Text",
+    "text": "123",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 2,
+      "element_id": "ef080c6299d29186933c0961310001a8",
+      "coordinates": "CoordinatesMetadata(points=((1401.7319444444443, 2028.8822222222223), (1401.7319444444443, 2070.393333333333), (1512.3590555555554, 2070.393333333333), (1512.3590555555554, 2028.8822222222223)), system=<unstructured.documents.coordinates.PixelSpace object at 0x31669c2c0>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.643824",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf"
+    }
+  },
+  {
+    "id": "Content_40",
+    "type": "PageBreak",
+    "text": "",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": null,
+      "element_id": "59e6fb17b3f7c30871a3f571919a6dc1",
+      "coordinates": null,
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.643831",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf"
+    }
+  },
+  {
+    "id": "Content_41",
+    "type": "Header",
+    "text": "202 Goosen et al.",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 3,
+      "element_id": "87d2452c1073d87efc642775ab32b1c4",
+      "coordinates": "CoordinatesMetadata(points=((140.367431640625, 92.60527611111102), (140.367431640625, 116.17987060546875), (337.8086886666667, 116.17987060546875), (337.8086886666667, 92.60527611111102)), system=<unstructured.documents.coordinates.PixelSpace object at 0x31669f110>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.643837",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf",
+      "detection_class_prob": 0.8903322815895081
+    }
+  },
+  {
+    "id": "Content_42",
+    "type": "NarrativeText",
+    "text": "functional and clinical status was obtained using the HHS [11]. The patients completed three clinical patient-centered questionnaires (WOMAC [2], Oxford Hip Score [OHS] [7], and SF-36 [27]). On the ﬁrst postoperative day, hemoglo- bin and tissue damage parameters were analyzed. Radiologic examinations of the pelvis (pubis-centered) and hip were performed. At 6 weeks and 1 year postopera- tively, the patients were scored clinically and radiographs were obtained. Completed HHS, WOMAC, OHS, and SF- 36 forms were obtained.",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 3,
+      "element_id": "c11fd37f51a4157f26dac1e5db1f488b",
+      "coordinates": "CoordinatesMetadata(points=((141.72668744444445, 162.42606722222206), (141.72668744444445, 501.43120611111175), (806.8607177734375, 501.43120611111175), (806.8607177734375, 162.42606722222206)), system=<unstructured.documents.coordinates.PixelSpace object at 0x31669e870>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.643843",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf",
+      "detection_class_prob": 0.9555004835128784
+    }
+  },
+  {
+    "id": "Content_43",
+    "type": "NarrativeText",
+    "text": "To test the effect of the blinding, at the end of the 1-year followup, patients and the investigator were asked to indicate the approach (MIS or CLASS) they thought had been used. The blinding then was lifted and patients were informed about the procedure that actually had been performed.",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 3,
+      "element_id": "bd47544836c464679b3e70758126f33c",
+      "coordinates": "CoordinatesMetadata(points=((141.72668744444448, 508.24451755555594), (141.72668744444448, 708.9853727777788), (808.7809448242188, 708.9853727777788), (808.7809448242188, 508.24451755555594)), system=<unstructured.documents.coordinates.PixelSpace object at 0x31669f830>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.643849",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf",
+      "detection_class_prob": 0.9540305733680725
+    }
+  },
+  {
+    "id": "Content_44",
+    "type": "NarrativeText",
+    "text": "Radiologic examinations were analyzed at the 1-year followup. The inclination angle of the acetabular compo- nent [21, 24], heterotopic bone formation [4], femoral component position [5], and leg length difference [28] were determined.",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 3,
+      "element_id": "ba82e842b09bca784281a17fe586401c",
+      "coordinates": "CoordinatesMetadata(points=((141.69989013671875, 715.7986842222231), (141.69989013671875, 881.8945979444453), (807.56689453125, 881.8945979444453), (807.56689453125, 715.7986842222231)), system=<unstructured.documents.coordinates.PixelSpace object at 0x31669c200>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.643855",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf",
+      "detection_class_prob": 0.950429379940033
+    }
+  },
+  {
+    "id": "Content_45",
+    "type": "NarrativeText",
+    "text": "The primary end point of this study constituted the HHS score at 6 weeks. A HHS difference of 4 points was shown to be the best cutoff point for optimal sensitivity and speciﬁcity to detect clinical improvement, as de- scribed by Hoeskma et al. [14]. Based on a Type I error of 5% and SD for the classic approach of 9.8, the sample size for the primary end point was calculated to have 80% power. To detect a clinically important difference of 5 HHS points or more between the MIS and CLASS groups, 120 patients were required for this study. Continuous variables are presented as means and SDs and categori- cal data as proportions and percentages in descriptive analysis.",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 3,
+      "element_id": "b3070076f704cdb08965ac096f85a0e0",
+      "coordinates": "CoordinatesMetadata(points=((141.70912170410156, 888.8656505555565), (141.70912170410156, 1331.6478727777783), (807.9520263671875, 1331.6478727777783), (807.9520263671875, 888.8656505555565)), system=<unstructured.documents.coordinates.PixelSpace object at 0x31669c260>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.643861",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf",
+      "detection_class_prob": 0.9523262977600098
+    }
+  },
+  {
+    "id": "Content_46",
+    "type": "NarrativeText",
+    "text": "We analyzed differences between groups with the independent Student t-test for continuous variables. The Levene test was used to test the assumption of equal group variance. Subgroup analyses of continuous variables were performed based on one-way ANOVA with post hoc tests using a Bonferroni correction. We used chi square and Fisher’s exact tests to analyze differences between cate- gorical variables depending on number of categories and group size. For all tests, a two-tailed signiﬁcance level of p\\0.05 was used. Data analysis was conducted using SPSS Version 15.0 (SPSS Inc, Chicago, IL).",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 3,
+      "element_id": "50ce3b30d658bc9f4598d7feca192cb2",
+      "coordinates": "CoordinatesMetadata(points=((141.1140899658203, 1338.4611842222228), (141.1140899658203, 1712.1112646111112), (807.9154663085938, 1712.1112646111112), (807.9154663085938, 1338.4611842222228)), system=<unstructured.documents.coordinates.PixelSpace object at 0x31669e510>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.643867",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf",
+      "detection_class_prob": 0.9561920166015625
+    }
+  },
+  {
+    "id": "Content_47",
+    "type": "Title",
+    "text": "Results",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 3,
+      "element_id": "eaf4def0b2b674a04c859a8bf8441b78",
+      "coordinates": "CoordinatesMetadata(points=((141.1765899658203, 1787.885139777778), (141.1765899658203, 1815.5590286666668), (228.91090393066406, 1815.5590286666668), (228.91090393066406, 1787.885139777778)), system=<unstructured.documents.coordinates.PixelSpace object at 0x3172306e0>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.643873",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf",
+      "detection_class_prob": 0.8163489103317261
+    }
+  },
+  {
+    "id": "Content_48",
+    "type": "NarrativeText",
+    "text": "One hundred twenty patients were enrolled in the study. (Fig. 1) Missing value analysis shows 3.3% of the primary end point data, HHS at 6 weeks, and 9.2% at 1 year were missing. In two cases (AL-MIS), the perioperative",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 3,
+      "element_id": "f10371f220bd2509abc81af5eda05849",
+      "coordinates": "CoordinatesMetadata(points=((140.50111389160156, 1857.3521356666668), (140.50111389160156, 1988.8031078888891), (803.1077253888888, 1988.8031078888891), (803.1077253888888, 1857.3521356666668)), system=<unstructured.documents.coordinates.PixelSpace object at 0x31708e300>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.643879",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf",
+      "detection_class_prob": 0.9394314289093018
+    }
+  },
+  {
+    "id": "Content_49",
+    "type": "Text",
+    "text": "123",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 3,
+      "element_id": "731f59b958aa7d944acb68f5731c5912",
+      "coordinates": "CoordinatesMetadata(points=((145.66916666666665, 2028.8822222222223), (145.66916666666665, 2070.393333333333), (256.2962777777778, 2070.393333333333), (256.2962777777778, 2028.8822222222223)), system=<unstructured.documents.coordinates.PixelSpace object at 0x31708fef0>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.643885",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf"
+    }
+  },
+  {
+    "id": "Content_50",
+    "type": "Text",
+    "text": "Clinical Orthopaedics and Related Research1",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 3,
+      "element_id": "74753ad958846a847707f5b0ae7fcc96",
+      "coordinates": "CoordinatesMetadata(points=((1069.2894523888888, 85.13788555555568), (1069.2894523888888, 116.12805388888887), (1511.8144444444445, 116.12805388888887), (1511.8144444444445, 85.13788555555568)), system=<unstructured.documents.coordinates.PixelSpace object at 0x31669fda0>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.643892",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf"
+    }
+  },
+  {
+    "id": "Content_51",
+    "type": "NarrativeText",
+    "text": "treatment protocol had to be violated; after reaming, the situation was evaluated as unﬁt for a noncemented cup. These patients received reversed hybrid prostheses and continued the study program according to the intention-to- treat principle. Three patients were unavailable for clinical and radiologic evaluations at 6 weeks and 1 year postop- eratively (one repatriation, two revisions). Six patients were not analyzed at 1-year followup postoperatively (four revisions, one death, and one debrided infected prosthesis). After the 1-year followup, 46% of the MIS patients and 45% of the CLASS patients rightfully thought they were treated this way. The investigator correctly allocated the perceived procedure in 57% of the cases in the MIS group and 52% in the CLASS group.",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 3,
+      "element_id": "748ab455bb4ecd2cb3d0a976b37af573",
+      "coordinates": "CoordinatesMetadata(points=((850.1314697265625, 162.3956259444444), (850.1314697265625, 640.7185668945312), (1516.3807373046875, 640.7185668945312), (1516.3807373046875, 162.3956259444444)), system=<unstructured.documents.coordinates.PixelSpace object at 0x31669d460>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.643898",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf",
+      "detection_class_prob": 0.9503715634346008
+    }
+  },
+  {
+    "id": "Content_52",
+    "type": "NarrativeText",
+    "text": "Other than length of incision and mean operation time, perioperative variables were similar between the groups (Tables 1, 2). For the MIS approach, operative time was 10 minutes longer (p = 0.004) than for the classic approach. A signiﬁcant decrease (p = 0.028) in operating time was observed during the course of the study between the ﬁrst 30 MIS procedures conducted (74 minutes) and the last 30 MIS procedures (64 minutes) While performing the MIS, ﬁve procedures warranted extension of the initial gluteus muscle incision by 1 to 5 cm distally and/or 2 to 4 cm proximally. In four cases, cerclage wires were applied for a proximal ﬁssure of the femur, and in one, venous bleeding needed to be stopped.",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 3,
+      "element_id": "c19d3918ea7a6d5f8302d56498f14763",
+      "coordinates": "CoordinatesMetadata(points=((850.3857971666667, 646.636101111112), (850.3857971666667, 1089.6998291015625), (1516.4591064453125, 1089.6998291015625), (1516.4591064453125, 646.636101111112)), system=<unstructured.documents.coordinates.PixelSpace object at 0x31669e990>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.643903",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf",
+      "detection_class_prob": 0.9507798552513123
+    }
+  },
+  {
+    "id": "Content_53",
+    "type": "NarrativeText",
+    "text": "There were no signiﬁcant differences in OHS or WO- MAC scores between groups or individual surgeons (Table 3). The MIS group had higher HHS scores at 6 weeks (p = 0.03) and 1-year (p = 0.03) followups. Subgroup analysis showed the HHS in the PL-MIS group was signiﬁcantly greater (p = 0.009) than in the other groups. At 6 weeks followup, the SF-36 showed statisti- cally signiﬁcantly better (p = 0.04) results for the PL-MIS group than for the other groups.",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 3,
+      "element_id": "50f75ce54e624574ffbc985eabb20d2a",
+      "coordinates": "CoordinatesMetadata(points=((850.3857971666667, 1096.3893759444454), (850.3857971666667, 1400.8041812777774), (1517.06494140625, 1400.8041812777774), (1517.06494140625, 1096.3893759444454)), system=<unstructured.documents.coordinates.PixelSpace object at 0x31669fe30>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.643910",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf",
+      "detection_class_prob": 0.9559934139251709
+    }
+  },
+  {
+    "id": "Content_54",
+    "type": "NarrativeText",
+    "text": "No differences in perioperative complications or reoperations were seen among the four groups (Table 4) Although not signiﬁcantly different from the CLASS group (two of 60), the rate of complications in the MIS group was high (six of 60). Four of six perioperative femoral ﬁssures occurred in the AL-MIS group. Three of them were repaired with cerclage wire preoperatively and two war- ranted revision within 6 months. One crack was not noticed intraoperatively and resulted in subsidence requiring stem revision. Two femoral ﬁssures occurred in the AL-CLASS group and were wired intraoperatively. One stem (AL- MIS) had to be revised because of early aseptic loosening. For the ﬁrst 60 patients enrolled in the study, a signiﬁcantly greater (p = 0.01) relative risk of perioperative complica- tions of 2.00 (95% conﬁdence interval [CI], 1.60–3.45) was found in the MIS group compared with the CLASS group. In the next 60 patients, the relative risk with respect to MIS",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 3,
+      "element_id": "64e8d0c3c6574cafbc5e1b20a98f4c45",
+      "coordinates": "CoordinatesMetadata(points=((850.3890579444443, 1407.7752338888886), (850.3890579444443, 1988.8217397777773), (1515.261962890625, 1988.8217397777773), (1515.261962890625, 1407.7752338888886)), system=<unstructured.documents.coordinates.PixelSpace object at 0x316706210>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.643916",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf",
+      "detection_class_prob": 0.9486026167869568
+    }
+  },
+  {
+    "id": "Content_55",
+    "type": "PageBreak",
+    "text": "",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": null,
+      "element_id": "59e6fb17b3f7c30871a3f571919a6dc1",
+      "coordinates": null,
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.643922",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf"
+    }
+  },
+  {
+    "id": "Content_56",
+    "type": "Header",
+    "text": "Volume 469, Number 1, January 2011",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 4,
+      "element_id": "6868d1b1697a4fa592982aa45d41af5b",
+      "coordinates": "CoordinatesMetadata(points=((141.73222222222222, 92.60527611111102), (141.73222222222222, 116.35810089111328), (513.1874629444444, 116.35810089111328), (513.1874629444444, 92.60527611111102)), system=<unstructured.documents.coordinates.PixelSpace object at 0x31669c710>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.643928",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf",
+      "detection_class_prob": 0.9203640222549438
+    }
+  },
+  {
+    "id": "Content_57",
+    "type": "Header",
+    "text": "Minimally Invasive versus Classic Procedures 203",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 4,
+      "element_id": "265f038f269344a57c253aec881d3170",
+      "coordinates": "CoordinatesMetadata(points=((994.6873168945312, 92.60527611111102), (994.6873168945312, 116.12805388888887), (1511.821118444444, 116.12805388888887), (1511.821118444444, 92.60527611111102)), system=<unstructured.documents.coordinates.PixelSpace object at 0x31669c7d0>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.643934",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf",
+      "detection_class_prob": 0.8209351897239685
+    }
+  },
+  {
+    "id": "Content_58",
+    "type": "NarrativeText",
+    "text": "Fig. 1 Thetrialproﬁleisshownin this diagram. BMI = body mass index; MIS = minimally invasive surgery; AL-MIS = antero- lateral MIS; PL-MIS = postero- lateral MIS; CLASS = classic approach; AL-CLASS = antero- lateral CLASS; PL-CLASS = posterolateral CLASS.",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 4,
+      "element_id": "fb680934812986b9bacdec6c92266928",
+      "coordinates": "CoordinatesMetadata(points=((137.39064025878906, 159.25216944444443), (137.39064025878906, 404.47712777777804), (462.142333984375, 404.47712777777804), (462.142333984375, 159.25216944444443)), system=<unstructured.documents.coordinates.PixelSpace object at 0x31669d5b0>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.643940",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf",
+      "detection_class_prob": 0.9209983944892883
+    }
+  },
+  {
+    "id": "Content_59",
+    "type": "Image",
+    "text": "235 uncemented total hip arthroplasties   screened for eligibility   115 ineligible      52 older than 70 years         48 with BMI over 30   15 operated on ipsilateral hip   120 enrolled and randomly allocated   60 allocated to MIS   60 allocated to CLASS   30 allocated to   30 allocated to   30 allocated to   30 allocated to    AL-MIS   PL-MIS   AL-CLASS   PL-CLASS   1 emigration   1 lost to followup   1 early revision   1 early revision   4 early revisions   1 reoperation   1 unrelated death   1 lost to followup   28 completed at   29 completed 1   29 completed at   29 completed 1   least 6 weeks   year of study   least 6 weeks of   year of study   of study;   study;   24 completed 1   27 completed 1   year of study   year of study  ",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 4,
+      "element_id": "ae6ddb068d79aff6c692dfb6451b155e",
+      "coordinates": "CoordinatesMetadata(points=((421.0218811035156, 166.83631896972656), (421.0218811035156, 1250.8582763671875), (1476.5531005859375, 1250.8582763671875), (1476.5531005859375, 166.83631896972656)), system=<unstructured.documents.coordinates.PixelSpace object at 0x31669d820>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.643946",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf",
+      "image_path": "/Users/kunalgoswami/Documents/GitHub/MyCodes/extracted_images_Content/figure-4-1.jpg",
+      "detection_class_prob": 0.5645378232002258
+    }
+  },
+  {
+    "id": "Content_60",
+    "type": "NarrativeText",
+    "text": "was reduced to 1.36, a nonsigniﬁcant level (95% CI, 0.73– 2.50).",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 4,
+      "element_id": "62954fbd6423e4e27224ea8511fe3e9b",
+      "coordinates": "CoordinatesMetadata(points=((141.73222222222222, 1311.5594005555554), (141.73222222222222, 1373.878230944444), (807.3344116210938, 1373.878230944444), (807.3344116210938, 1311.5594005555554)), system=<unstructured.documents.coordinates.PixelSpace object at 0x17af8fe90>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.643952",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf",
+      "detection_class_prob": 0.9085429906845093
+    }
+  },
+  {
+    "id": "Content_61",
+    "type": "NarrativeText",
+    "text": "Groin circumference and BMI did not correlate with incision length, complication rates, or radiologic or clinical results in the MIS group.",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 4,
+      "element_id": "77dd71db3234f4f1ec1cf6214ff4af2e",
+      "coordinates": "CoordinatesMetadata(points=((141.73222222222222, 1380.8492835555555), (141.73222222222222, 1477.6553142777775), (806.2564697265625, 1477.6553142777775), (806.2564697265625, 1380.8492835555555)), system=<unstructured.documents.coordinates.PixelSpace object at 0x3170c2060>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.643962",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf",
+      "detection_class_prob": 0.926672101020813
+    }
+  },
+  {
+    "id": "Content_62",
+    "type": "NarrativeText",
+    "text": "No differences in radiographic measures were observed between the MIS and classic approach THAs (Table 5). The inclination angle of the acetabular component was relatively high in the posterolateral approach compared with the anterolateral approach.",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 4,
+      "element_id": "3119504b03793bee472b9722c9b64182",
+      "coordinates": "CoordinatesMetadata(points=((141.73222222222222, 1484.6263668888885), (141.73222222222222, 1650.564539444444), (810.9786987304688, 1650.564539444444), (810.9786987304688, 1484.6263668888885)), system=<unstructured.documents.coordinates.PixelSpace object at 0x17cec6060>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.643968",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf",
+      "detection_class_prob": 0.9493737816810608
+    }
+  },
+  {
+    "id": "Content_63",
+    "type": "Title",
+    "text": "Discussion",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 4,
+      "element_id": "fe71a302c485fdb7f4d117729f5e9d77",
+      "coordinates": "CoordinatesMetadata(points=((141.6668243408203, 1726.338414611111), (141.6668243408203, 1754.0123034999997), (266.79339599609375, 1754.0123034999997), (266.79339599609375, 1726.338414611111)), system=<unstructured.documents.coordinates.PixelSpace object at 0x3777f7f20>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.643974",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf",
+      "detection_class_prob": 0.8481302261352539
+    }
+  },
+  {
+    "id": "Content_64",
+    "type": "NarrativeText",
+    "text": "The aims of our study were to compare the effects of MIS and CLASS approaches on perioperative factors, compli- cation incidence, and clinical and radiologic outcomes. We also scrutinized the effects of thigh circumference and BMI on perioperative and clinical outcomes.",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 4,
+      "element_id": "bc074f532f24e81461521686e31e15dd",
+      "coordinates": "CoordinatesMetadata(points=((141.73222222222225, 1795.9603842777772), (141.73222222222225, 1961.8985568333333), (808.0858154296875, 1961.8985568333333), (808.0858154296875, 1795.9603842777772)), system=<unstructured.documents.coordinates.PixelSpace object at 0x3777f7b90>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.643980",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf",
+      "detection_class_prob": 0.9454942345619202
+    }
+  },
+  {
+    "id": "Content_65",
+    "type": "NarrativeText",
+    "text": "Our double-blind, randomized study showed a statisti- cally signiﬁcant advantage of MIS over standard approaches in THA regarding HHS scores at 6 weeks and 1-year followups. In additional subgroup analysis, this superiority was found to be caused by the favorable results in the PL-MIS group. However, the observed differences in HHS scores were too small to be considered clinically relevant. In addition, SF-36 quality of life scores were higher in favor of MIS procedures after 6 weeks followup.",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 4,
+      "element_id": "17f57dc944b72d73ca6cb433722c0f80",
+      "coordinates": "CoordinatesMetadata(points=((850.3913319444446, 1311.5510983888887), (850.3913319444446, 1624.5872802734375), (1511.786206833333, 1624.5872802734375), (1511.786206833333, 1311.5510983888887)), system=<unstructured.documents.coordinates.PixelSpace object at 0x31708e0f0>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.643990",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf",
+      "detection_class_prob": 0.8365474939346313
+    }
+  },
+  {
+    "id": "Content_66",
+    "type": "Text",
+    "text": "There are some limitations in this study. First, we were",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 4,
+      "element_id": "55512040bdf4671b30bc6b424971c900",
+      "coordinates": "CoordinatesMetadata(points=((881.886984888889, 1622.8823483888887), (881.886984888889, 1650.5562372777774), (1511.6118613333333, 1650.5562372777774), (1511.6118613333333, 1622.8823483888887)), system=<unstructured.documents.coordinates.PixelSpace object at 0x3777f7a10>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.643996",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf"
+    }
+  },
+  {
+    "id": "Content_67",
+    "type": "NarrativeText",
+    "text": "unable to mask posterolateral or anterolateral incisions. Although the posterolateral incision generally was made 2 cm inferior to the anterolateral incision, the shape of the incision was identical, because the same curved ruler was used. We believe blinding was successful to obtain unbi- ased results, because the patients failed to correctly identify a scar after classic or extended MIS. Success in main- taining blinding of patients has not been evaluated in previous studies. The second limitation is the relatively",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 4,
+      "element_id": "ab6022e61fa152d826a44619287a91b6",
+      "coordinates": "CoordinatesMetadata(points=((850.3913319444446, 1633.258544921875), (850.3913319444446, 1961.8874872777774), (1511.7668351111108, 1961.8874872777774), (1511.7668351111108, 1633.258544921875)), system=<unstructured.documents.coordinates.PixelSpace object at 0x3777f7dd0>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.644003",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf",
+      "detection_class_prob": 0.9212257862091064
+    }
+  },
+  {
+    "id": "Content_68",
+    "type": "Text",
+    "text": "123",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 4,
+      "element_id": "9674a2b459768922352fd77e27571e3b",
+      "coordinates": "CoordinatesMetadata(points=((1401.7319444444443, 2028.8822222222223), (1401.7319444444443, 2070.393333333333), (1512.3590555555554, 2070.393333333333), (1512.3590555555554, 2028.8822222222223)), system=<unstructured.documents.coordinates.PixelSpace object at 0x317097ad0>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.644009",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf"
+    }
+  },
+  {
+    "id": "Content_69",
+    "type": "PageBreak",
+    "text": "",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": null,
+      "element_id": "59e6fb17b3f7c30871a3f571919a6dc1",
+      "coordinates": null,
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.644016",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf"
+    }
+  },
+  {
+    "id": "Content_70",
+    "type": "Header",
+    "text": "204 Goosen et al.",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 5,
+      "element_id": "83eea9fa543d363a11f11261e50b46ea",
+      "coordinates": "CoordinatesMetadata(points=((139.05921936035156, 92.60527611111102), (139.05921936035156, 116.12805388888887), (337.8086886666667, 116.12805388888887), (337.8086886666667, 92.60527611111102)), system=<unstructured.documents.coordinates.PixelSpace object at 0x3777f7530>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.644022",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf",
+      "detection_class_prob": 0.8679616451263428
+    }
+  },
+  {
+    "id": "Content_71",
+    "type": "Text",
+    "text": "Clinical Orthopaedics and Related Research1",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 5,
+      "element_id": "4c6a1ff7397ff090d39eb28a0d6b846c",
+      "coordinates": "CoordinatesMetadata(points=((1069.2894523888888, 85.13788555555568), (1069.2894523888888, 116.12805388888887), (1511.8144444444445, 116.12805388888887), (1511.8144444444445, 85.13788555555568)), system=<unstructured.documents.coordinates.PixelSpace object at 0x3777f7d40>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.644028",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf"
+    }
+  },
+  {
+    "id": "Content_72",
+    "type": "NarrativeText",
+    "text": "Table 1. Demographic characteristics",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 5,
+      "element_id": "88cba037808f7cc545d9bdb3a68dde72",
+      "coordinates": "CoordinatesMetadata(points=((141.73222222222222, 166.65383611111096), (141.73222222222222, 190.45888722222216), (511.9662170410156, 190.45888722222216), (511.9662170410156, 166.65383611111096)), system=<unstructured.documents.coordinates.PixelSpace object at 0x31669ea20>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.644034",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf",
+      "detection_class_prob": 0.7335606217384338
+    }
+  },
+  {
+    "id": "Content_73",
+    "type": "Table",
+    "text": "Parameter Approach p Value MIS Classic PL1–AL2 PL1–AL2 Hips (n) 60 60 30–30 30–30 Gender (n) Male 30 29 1.0a 15–15 13–16 .89a Female 30 31 15–15 17–14 Height in m (SD) 1.73 (0.07) 1.73 (0.08) .94b 1.72 (0.06)–1.74 (0.08) 1.73 (0.07)–1.73 (0.09) .89c Weight in kg (SD) 79.5 (11.0) 79.3 (11.9) .93b 78 (9.8)–81 (12.1) 80 (9.2)–78 (14.2) .80c Body Mass Index (SD) 26.6 (2.8) 26.4 (2.8) .80b 26.4 (2.6)–26.7 (3.1) 26.8 (2.7)–26.1 (2.8) .74c Age at operation in years (SD) 60 (6.8) 62 (6.6) .13b 60 (6.3)–60 (7.4) 62 (6.3)–62 (6.9) .51c Preoperative diagnosis (n) Osteoarthritis 55 59 .32a 27–28 29–30 .45a Osteonecrosis 1 0 0–1 Developmental dysplasia 2 1 2–0 1–0 Posttrauma 2 0 1–1 Side (n) Right 39 36 .57a 20–19 18–18 .94a Left 21 24",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 5,
+      "element_id": "e0e3ea6c6b05b78a7964b7ca4297fb98",
+      "coordinates": "CoordinatesMetadata(points=((129.7116241455078, 210.01715087890625), (129.7116241455078, 1356.2677001953125), (1530.7811279296875, 1356.2677001953125), (1530.7811279296875, 210.01715087890625)), system=<unstructured.documents.coordinates.PixelSpace object at 0x31669dd30>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.644041",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf",
+      "is_table": true,
+      "image_path": "/Users/kunalgoswami/Documents/GitHub/MyCodes/extracted_images_Content/table-5-1.jpg",
+      "detection_class_prob": 0.9046767354011536
+    },
+    "html_content": "<table><thead><tr><th></th><th rowspan=\"2\">MIS PL'-AL?</th><th rowspan=\"2\">Classic PL'-AL?</th><th rowspan=\"2\"></th></tr><tr><th></th></tr></thead><tbody><tr><td rowspan=\"2\">Hips (n)</td><td>60</td><td>60</td><td></td></tr><tr><td>30-30</td><td>30-30</td><td></td></tr><tr><td colspan=\"4\">Gender (n)</td></tr><tr><td rowspan=\"2\">Male</td><td>30</td><td>29</td><td>\"</td></tr><tr><td>15-15</td><td>13-16</td><td>89\"</td></tr><tr><td rowspan=\"2\">Female</td><td>30</td><td>31</td><td></td></tr><tr><td>15-15</td><td>17-14</td><td></td></tr><tr><td rowspan=\"2\">Height in m (SD)</td><td>1.73 (0.07)</td><td>1.73 (0.08)</td><td>94?</td></tr><tr><td>1.72 (0.06)-1.74 (0.08)</td><td>1.73 (0.07)-1.73 (0.09)</td><td>89°</td></tr><tr><td rowspan=\"2\">Weight in kg (SD)</td><td>79.5 (11.0)</td><td>79.3 (11.9)</td><td>93°</td></tr><tr><td>78 (9.8)-81 (12.1)</td><td>80 (9.2)-78 (14.2)</td><td>.80°</td></tr><tr><td rowspan=\"2\">Body Mass Index (SD)</td><td>26.6 (2.8)</td><td>26.4 (2.8)</td><td>80°</td></tr><tr><td>26.4 (2.6)-26.7 (3.1)</td><td>26.8 (2.7)-26.1 (2.8)</td><td>74°</td></tr><tr><td rowspan=\"2\">Age at operation in years (SD)</td><td>60 (6.8)</td><td>62 (6.6)</td><td>13°</td></tr><tr><td>60 (6.3)-60 (7.4)</td><td>62 (6.3)-62 (6.9)</td><td>51°</td></tr><tr><td>Preoperative diagnosis (n)</td><td></td><td></td><td></td></tr><tr><td>Osteoarthritis</td><td>55</td><td>59</td><td>32\"</td></tr><tr><td rowspan=\"2\">Osteonecrosis</td><td>27-28</td><td>29-30</td><td>45°</td></tr><tr><td>1</td><td>0</td><td></td></tr><tr><td></td><td>0-1</td><td></td><td></td></tr><tr><td rowspan=\"2\">Developmental dysplasia</td><td>2</td><td>1</td><td></td></tr><tr><td>2-0</td><td>1-0</td><td></td></tr><tr><td rowspan=\"2\">Posttrauma</td><td>2</td><td>0</td><td></td></tr><tr><td>1-1</td><td></td><td></td></tr><tr><td colspan=\"4\">Side (n)</td></tr><tr><td rowspan=\"2\">Right</td><td>39</td><td>36</td><td>57?</td></tr><tr><td>20-19</td><td>18-18</td><td>94\"</td></tr><tr><td>Left</td><td>21</td><td>24</td><td></td></tr></tbody></table>"
+  },
+  {
+    "id": "Content_74",
+    "type": "Text",
+    "text": "10–11",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 5,
+      "element_id": "e6e85cd0752bcfcc4bbdeb24b6886682",
+      "coordinates": "CoordinatesMetadata(points=((623.1489480555556, 1337.801247388889), (623.1489480555556, 1361.3240251666666), (681.9558925, 1361.3240251666666), (681.9558925, 1337.801247388889)), system=<unstructured.documents.coordinates.PixelSpace object at 0x31669d3a0>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.644049",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf"
+    }
+  },
+  {
+    "id": "Content_75",
+    "type": "Text",
+    "text": "12–12",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 5,
+      "element_id": "72b79e5f2f8a87c274616dd553198b91",
+      "coordinates": "CoordinatesMetadata(points=((1029.4461272222222, 1337.801247388889), (1029.4461272222222, 1361.3240251666666), (1088.2530716666668, 1361.3240251666666), (1088.2530716666668, 1337.801247388889)), system=<unstructured.documents.coordinates.PixelSpace object at 0x17ce5d280>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.644056",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf"
+    }
+  },
+  {
+    "id": "Content_76",
+    "type": "FigureCaption",
+    "text": "1 posterolateral; 2anterolateral; achi square test; bindependent Student t-test; cone-way ANOVA with Bonferroni correction.",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 5,
+      "element_id": "7c05e28a2e6c3907e7610444739eae3a",
+      "coordinates": "CoordinatesMetadata(points=((141.73222222222222, 1379.8481758333332), (141.73222222222222, 1407.7979736328125), (1335.46630859375, 1407.7979736328125), (1335.46630859375, 1379.8481758333332)), system=<unstructured.documents.coordinates.PixelSpace object at 0x317212f30>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.644062",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf",
+      "detection_class_prob": 0.8107962012290955
+    }
+  },
+  {
+    "id": "Content_77",
+    "type": "NarrativeText",
+    "text": "short ﬁnal followup of 1 year. Future studies should investigate long-term results in fully blinded patients. The third limitation constitutes our sample size for subgroup analysis, which is relatively small and may explain our inability to identify any signiﬁcant differences in compli- cation and revision rates among the four groups. The fourth limitation is the incomplete followup of seven patients from the analysis owing to reoperations. This may have skewed our results.",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 5,
+      "element_id": "bb3ef43187fe5e70449dee807982db39",
+      "coordinates": "CoordinatesMetadata(points=((140.4840545654297, 1472.0319005555555), (140.4840545654297, 1776.3920979444442), (805.9083862304688, 1776.3920979444442), (805.9083862304688, 1472.0319005555555)), system=<unstructured.documents.coordinates.PixelSpace object at 0x3172129f0>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.644070",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf",
+      "detection_class_prob": 0.9581853747367859
+    }
+  },
+  {
+    "id": "Content_78",
+    "type": "NarrativeText",
+    "text": "Previous comparative studies have not shown any dif- ferences between MIS and CLASS approaches [3, 6, 16, 19, 20, 22]. Bennett et al. [3] attempted to blind the patient and investigator by applying a bandage, resulting in a limited followup of only 2 days. Dorr et al. [8] performed a trial of 60 THAs (30 PL-MIS versus 30 PL-CLASS) by",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 5,
+      "element_id": "4cdd0c7c13ed48397ccf5cab1c20125c",
+      "coordinates": "CoordinatesMetadata(points=((141.0416259765625, 1783.2054093888887), (141.0416259765625, 1983.9462646111108), (807.6129760742188, 1983.9462646111108), (807.6129760742188, 1783.2054093888887)), system=<unstructured.documents.coordinates.PixelSpace object at 0x317212240>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.644076",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf",
+      "detection_class_prob": 0.9532873034477234
+    }
+  },
+  {
+    "id": "Content_79",
+    "type": "NarrativeText",
+    "text": "extending the MIS incision to a length of 20 cm postop- eratively. They observed a signiﬁcantly shorter hospital stay and less pain on each postoperative day in the patients who had the PL-MIS procedure. However, no differences could be observed after their ﬁnal 6-week followup.",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 5,
+      "element_id": "191656290e72ca81ba48f1d6dc101a21",
+      "coordinates": "CoordinatesMetadata(points=((850.3857971666666, 1472.0235983888888), (850.3857971666666, 1637.9617709444444), (1514.253662109375, 1637.9617709444444), (1514.253662109375, 1472.0235983888888)), system=<unstructured.documents.coordinates.PixelSpace object at 0x317211a30>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.644082",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf",
+      "detection_class_prob": 0.9470493197441101
+    }
+  },
+  {
+    "id": "Content_80",
+    "type": "NarrativeText",
+    "text": "In our study, overall no differences in perioperative complication rates or postoperative reoperations between classic and MIS groups were found. However, despite a lack of statistical signiﬁcance, the rate of complications was higher in the MIS group (six of 60) compared with the group that had the classic approach (two of 60). Additional analysis revealed a learning curve based on the relative risk of complications during the study period. Other studies failed to show a difference or trend between the MIS and classic approaches regarding complication rates or risks",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 5,
+      "element_id": "69627ce601c08b7414dddb47e00ced6b",
+      "coordinates": "CoordinatesMetadata(points=((849.862548828125, 1644.9328235555554), (849.862548828125, 1983.937962444444), (1514.32275390625, 1983.937962444444), (1514.32275390625, 1644.9328235555554)), system=<unstructured.documents.coordinates.PixelSpace object at 0x317212570>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.644088",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf",
+      "detection_class_prob": 0.9548046588897705
+    }
+  },
+  {
+    "id": "Content_81",
+    "type": "Text",
+    "text": "123",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 5,
+      "element_id": "c767a2edb3875e9aef19e81e74adf7c1",
+      "coordinates": "CoordinatesMetadata(points=((145.66916666666665, 2028.8822222222223), (145.66916666666665, 2070.393333333333), (256.2962777777778, 2070.393333333333), (256.2962777777778, 2028.8822222222223)), system=<unstructured.documents.coordinates.PixelSpace object at 0x317211eb0>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.644094",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf"
+    }
+  },
+  {
+    "id": "Content_82",
+    "type": "PageBreak",
+    "text": "",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": null,
+      "element_id": "59e6fb17b3f7c30871a3f571919a6dc1",
+      "coordinates": null,
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.644101",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf"
+    }
+  },
+  {
+    "id": "Content_83",
+    "type": "Header",
+    "text": "Volume 469, Number 1, January 2011",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 6,
+      "element_id": "2a32926c4b9d3132557abf6e4f55da28",
+      "coordinates": "CoordinatesMetadata(points=((141.73222222222222, 92.60527611111102), (141.73222222222222, 116.20063018798828), (513.1874629444444, 116.20063018798828), (513.1874629444444, 92.60527611111102)), system=<unstructured.documents.coordinates.PixelSpace object at 0x31669f590>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.644107",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf",
+      "detection_class_prob": 0.906959593296051
+    }
+  },
+  {
+    "id": "Content_84",
+    "type": "Header",
+    "text": "Minimally Invasive versus Classic Procedures",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 6,
+      "element_id": "643333d12838155a0ab29dc324c1ef0c",
+      "coordinates": "CoordinatesMetadata(points=((997.123291015625, 92.60527611111102), (997.123291015625, 116.29689025878906), (1511.821118444444, 116.29689025878906), (1511.821118444444, 92.60527611111102)), system=<unstructured.documents.coordinates.PixelSpace object at 0x3171795e0>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.644113",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf",
+      "detection_class_prob": 0.8606326580047607
+    }
+  },
+  {
+    "id": "Content_85",
+    "type": "NarrativeText",
+    "text": "Table 2. Preoperative and directly postoperative results",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 6,
+      "element_id": "e120baeddbdd37fe61c020c19839450c",
+      "coordinates": "CoordinatesMetadata(points=((139.70407104492188, 166.65383611111096), (139.70407104492188, 190.45888722222216), (686.428466796875, 190.45888722222216), (686.428466796875, 166.65383611111096)), system=<unstructured.documents.coordinates.PixelSpace object at 0x317211e20>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.644119",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf",
+      "detection_class_prob": 0.8465567827224731
+    }
+  },
+  {
+    "id": "Content_86",
+    "type": "Table",
+    "text": "Parameter Approach Groin circumference (cm) (SD) MIS PL'-AL? Operation time (minutes) (SD) Preoperative incision length (cm) Hip in flexion (SD) 7.8 (1.4) 7.7 (14)-8.0 (1.5) Hip in extension (SD) 7.8 (1.6) 7.8 (1.5)-7.8 (1.5) Postoperative incision length (cm) Hip in flexion (SD) 8.5 (1.9) 8.6 (2.3)-8.4 (1.5) Hip in extension (SD) 8.4 (2.0) 8.6 (2.3)-8.2 (1.6) Perioperative blood loss (mL) (SD) 540 (321) 579 (362)-500 (273) Hemoglobin (mmol/L) Preoperative 9.0 (0.8) 9.0 (0.8)-8.9 (0.7) Postoperative 6.9 (0.8) 6.8 (0.8)-6.9 (0.7) Creatine kinase (IU/L) Preoperative 101 (65) 98 (34)-105 (89) Postoperative 485 (285) 503 (241)-464 (336) Myoglobin (u/L) Preoperative 37 (10) 34 (6)-39 (12) Postoperative 195 (153) 170 (127)-222 (175) p Value Classic 34° PL'-AL? 68° < 001\" 004? 18 <.001* 18 <.001* 18 <.001* 18 <.001* 490 (228) 348 452 (163)-532 (279) 36° 8.8 (0.7) Br 8.8 (0.8)-8.9 (0.7) 7m? 6.7 (0.9) 34\" 6.8 (0.9)-6.7 (0.9) 7m? 103 (45) 85° 102 (48)-104 (43) 7? 466 (295) 15° 441 (343)-495 (233) 88° 37 (10) 70° 38 (13)-37 (7) 40° 190 (107) 87 148 (83)-235 (113) 09°",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 6,
+      "element_id": "18f2977e0d5d97c9bc51feb9e6fc7e33",
+      "coordinates": "CoordinatesMetadata(points=((135.42434692382812, 191.44859313964844), (135.42434692382812, 1363.263671875), (1534.6798095703125, 1363.263671875), (1534.6798095703125, 191.44859313964844)), system=<unstructured.documents.coordinates.PixelSpace object at 0x317212b40>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.644125",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf",
+      "is_table": true,
+      "image_path": "/Users/kunalgoswami/Documents/GitHub/MyCodes/extracted_images_Content/table-6-2.jpg",
+      "detection_class_prob": 0.9090426564216614
+    },
+    "html_content": "<table><thead><tr><th>Parameter</th><th colspan=\"2\">Approach</th></tr></thead><tbody><tr><td rowspan=\"2\">Groin circumference (cm) (SD)</td><td>MIS</td><td>Classic</td></tr><tr><td>PL!-AL?</td><td>PL'-AL?</td></tr><tr><td>Operation time (minutes) (SD)</td><td></td><td></td></tr><tr><td colspan=\"3\">Preoperative incision length (cm)</td></tr><tr><td rowspan=\"2\">Hip in flexion (SD)</td><td>7.8 (1.4)</td><td></td></tr><tr><td>7.7 (14)-8.0 (1.5)</td><td rowspan=\"3\"></td></tr><tr><td rowspan=\"2\">Hip in extension (SD)</td><td>7.8 (1.6)</td></tr><tr><td>7.8 (1.5)-7.8 (1.5)</td></tr><tr><td>Postoperative incision length (cm)</td><td></td><td></td></tr><tr><td rowspan=\"2\">Hip in flexion (SD)</td><td>8.5 (1.9)</td><td></td></tr><tr><td>8.6 (2.3)-8.4 (1.5)</td><td></td></tr><tr><td rowspan=\"2\">Hip in extension (SD)</td><td>8.4 (2.0)</td><td>18</td></tr><tr><td>8.6 (2.3)-8.2 (1.6)</td><td></td></tr><tr><td rowspan=\"2\">Perioperative blood loss (mL) (SD)</td><td>540 (321)</td><td>490 (228)</td></tr><tr><td>579 (362)-500 (273)</td><td>452 (163)-532 (279)</td></tr><tr><td colspan=\"3\">Hemoglobin (mmol/L)</td></tr><tr><td rowspan=\"2\">Preoperative</td><td>9.0 (0.8)</td><td>8.8 0.7)</td></tr><tr><td>9.0 (0.8)-8.9 (0.7)</td><td>8.8 (0.8)-8.9 (0.7)</td></tr><tr><td rowspan=\"2\">Postoperative</td><td>6.9 (0.8)</td><td>6.7 (0.9)</td></tr><tr><td>6.8 (0.8)-6.9 (0.7)</td><td>6.8 (0.9)-6.7 (0.9)</td></tr><tr><td colspan=\"3\">Creatine kinase (IU/L)</td></tr><tr><td rowspan=\"2\">Preoperative</td><td>101 (65)</td><td>103 (45)</td></tr><tr><td>98 (34)-105 (89)</td><td>102 (48)-104 (43)</td></tr><tr><td rowspan=\"2\">Postoperative</td><td>485 (285)</td><td>466 (295)</td></tr><tr><td>503 (241)-464 (336)</td><td>441 (343)-495 (233)</td></tr><tr><td colspan=\"3\">Myoglobin (u/L)</td></tr><tr><td rowspan=\"2\">Preoperative</td><td>37 (10)</td><td>37 (10)</td></tr><tr><td>34 (6)-39 (12)</td><td>38 (13)-37 (7)</td></tr><tr><td rowspan=\"2\">Postoperative</td><td>195 (153)</td><td>190 (107)</td></tr><tr><td>170 (127)-222 (175)</td><td>148 (83)-235 (113)</td></tr></tbody></table>"
+  },
+  {
+    "id": "Content_87",
+    "type": "NarrativeText",
+    "text": "! posterolateral; anterolateral; “independent Student t-test; Pone-way ANOVA with Bonferroni correction; t statistically significant; * statisti- cally significant: PL-MIS and AL-MIS vs PL-CLASS and AL-CLASS.",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 6,
+      "element_id": "1b7bab1ffeb6b36ce52d312e84a44611",
+      "coordinates": "CoordinatesMetadata(points=((130.23214721679688, 1369.2977619444443), (130.23214721679688, 1425.28173828125), (1521.5623779296875, 1425.28173828125), (1521.5623779296875, 1369.2977619444443)), system=<unstructured.documents.coordinates.PixelSpace object at 0x317212210>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.644132",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf",
+      "detection_class_prob": 0.8849530220031738
+    }
+  },
+  {
+    "id": "Content_88",
+    "type": "NarrativeText",
+    "text": "[3, 6, 8, 19, 20, 22]. However, these studies were done by innovators and highly experienced surgeons; thus, it can be assumed that their results cannot be extrapolated to sur- geons who are relatively inexperienced with MIS.",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 6,
+      "element_id": "486806f5082549e39925b8430df33c73",
+      "coordinates": "CoordinatesMetadata(points=((141.7322222222222, 1505.7327338888888), (141.7322222222222, 1637.1837061111112), (803.0994232222221, 1637.1837061111112), (803.0994232222221, 1505.7327338888888)), system=<unstructured.documents.coordinates.PixelSpace object at 0x317213530>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.644137",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf",
+      "detection_class_prob": 0.9383124709129333
+    }
+  },
+  {
+    "id": "Content_89",
+    "type": "NarrativeText",
+    "text": "We also observed a learning curve based on operative time. Average operating time was greater for the THAs performed using MIS by approximately 10 minutes (68 versus 58 minutes). Kim [16] reported a shorter operative time for MIS when performed by surgeons who were experienced with it. Other studies showed no difference in operative time [3, 6, 8, 19, 20, 22, 29].",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 6,
+      "element_id": "fa9d4ebef8c1465123286139e46607d4",
+      "coordinates": "CoordinatesMetadata(points=((140.13140869140625, 1644.1547587222221), (140.13140869140625, 1879.2250731111108), (806.7835693359375, 1879.2250731111108), (806.7835693359375, 1644.1547587222221)), system=<unstructured.documents.coordinates.PixelSpace object at 0x317213bc0>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.644144",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf",
+      "detection_class_prob": 0.957211434841156
+    }
+  },
+  {
+    "id": "Content_90",
+    "type": "NarrativeText",
+    "text": "MIS can stand the test of time only when, in addition to improved cosmetic appearance of a smaller skin incision, it also generates less damage to functionally more important",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 6,
+      "element_id": "f74f6b7b9bf4aba295207af0c05f7cd6",
+      "coordinates": "CoordinatesMetadata(points=((141.72392005555565, 1886.1961257222222), (141.72392005555565, 1983.0021564444444), (808.626953125, 1983.0021564444444), (808.626953125, 1886.1961257222222)), system=<unstructured.documents.coordinates.PixelSpace object at 0x317213e90>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.644150",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf",
+      "detection_class_prob": 0.9386765956878662
+    }
+  },
+  {
+    "id": "Content_91",
+    "type": "NarrativeText",
+    "text": "structures such as muscles, tendons, nerves, and blood vessels. In our study, however, no statistical difference in muscle damage parameters could be established.",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 6,
+      "element_id": "181af383de29a5ee7d4b37e13989fdf8",
+      "coordinates": "CoordinatesMetadata(points=((850.383029777778, 1505.724431722222), (850.383029777778, 1602.5304624444443), (1515.7349853515625, 1602.5304624444443), (1515.7349853515625, 1505.724431722222)), system=<unstructured.documents.coordinates.PixelSpace object at 0x3172110d0>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.644156",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf",
+      "detection_class_prob": 0.9354350566864014
+    }
+  },
+  {
+    "id": "Content_92",
+    "type": "NarrativeText",
+    "text": "Anterolateral MIS is unpopular because of the perceived direct trauma caused by detaching the hip abductors and the difﬁculty approaching the hip through this route through a small window [26]. In another study, patients undergoing THA subjected to an anterolateral MIS expe- rienced signiﬁcantly better hip muscle strength, faster walking speed, and greater HHS [18]. In our study, all six femoral fractures occurred in patients undergoing the anterolateral approach; four of these were in the minimally invasive group. Three of the four femoral cracks in the AL- MIS group required early revision. When taking this",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 6,
+      "element_id": "1dd1afe1ebd0a62d013c139fb9a4303a",
+      "coordinates": "CoordinatesMetadata(points=((849.1693115234375, 1609.5015150555553), (849.1693115234375, 1982.9938542777777), (1514.9400634765625, 1982.9938542777777), (1514.9400634765625, 1609.5015150555553)), system=<unstructured.documents.coordinates.PixelSpace object at 0x317210f20>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.644162",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf",
+      "detection_class_prob": 0.9541716575622559
+    }
+  },
+  {
+    "id": "Content_93",
+    "type": "Text",
+    "text": "123",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 6,
+      "element_id": "e151af414fdaecbb3be26eff635d4c50",
+      "coordinates": "CoordinatesMetadata(points=((1401.7319444444443, 2028.8822222222223), (1401.7319444444443, 2070.393333333333), (1512.3590555555554, 2070.393333333333), (1512.3590555555554, 2028.8822222222223)), system=<unstructured.documents.coordinates.PixelSpace object at 0x3172135f0>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.644173",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf"
+    }
+  },
+  {
+    "id": "Content_94",
+    "type": "PageBreak",
+    "text": "",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": null,
+      "element_id": "59e6fb17b3f7c30871a3f571919a6dc1",
+      "coordinates": null,
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.644180",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf"
+    }
+  },
+  {
+    "id": "Content_95",
+    "type": "Header",
+    "text": "206 Goosen et al.",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 7,
+      "element_id": "4620d88aa8d3071973961e2e1df73c3c",
+      "coordinates": "CoordinatesMetadata(points=((137.98072814941406, 92.60527611111102), (137.98072814941406, 116.13727569580078), (337.8086886666667, 116.13727569580078), (337.8086886666667, 92.60527611111102)), system=<unstructured.documents.coordinates.PixelSpace object at 0x317212d20>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.644186",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf",
+      "detection_class_prob": 0.8732972145080566
+    }
+  },
+  {
+    "id": "Content_96",
+    "type": "Text",
+    "text": "Clinical Orthopaedics and Related Research1",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 7,
+      "element_id": "22b31be4c34c678c24c80d3b0b739533",
+      "coordinates": "CoordinatesMetadata(points=((1069.2894523888888, 85.13788555555568), (1069.2894523888888, 116.12805388888887), (1511.8144444444445, 116.12805388888887), (1511.8144444444445, 85.13788555555568)), system=<unstructured.documents.coordinates.PixelSpace object at 0x3777f74d0>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.644192",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf"
+    }
+  },
+  {
+    "id": "Content_97",
+    "type": "NarrativeText",
+    "text": "Table 3. Clinical results",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 7,
+      "element_id": "0327f9a2c18942f8c38a2be974370fee",
+      "coordinates": "CoordinatesMetadata(points=((141.73222222222222, 166.65383611111096), (141.73222222222222, 190.45888722222216), (384.55413818359375, 190.45888722222216), (384.55413818359375, 166.65383611111096)), system=<unstructured.documents.coordinates.PixelSpace object at 0x317211550>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.644198",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf",
+      "detection_class_prob": 0.39096349477767944
+    }
+  },
+  {
+    "id": "Content_98",
+    "type": "Title",
+    "text": "Table 4. Clinical results*",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 7,
+      "element_id": "d958840b831237c0577bb9fce16e5645",
+      "coordinates": "CoordinatesMetadata(points=((850.3936111111111, 166.65383611111096), (850.3936111111111, 190.45888722222216), (1109.0770263671875, 190.45888722222216), (1109.0770263671875, 166.65383611111096)), system=<unstructured.documents.coordinates.PixelSpace object at 0x317210d10>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.644204",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf",
+      "detection_class_prob": 0.25958654284477234
+    }
+  },
+  {
+    "id": "Content_99",
+    "type": "Table",
+    "text": "Scoring system = Approach p Value* Complications Approach p Value* MIS Classic MIS Classic PL'-AL? PL'-AL? PL'-AL? PL!-AL? Harris Hip Score (SD) Preoperative 6 2 08 Preoperative 58 (16) 57 (12) 69\" 24 0-2 24 60 (16)-56 (15) 57 (13)-57 (12) 65° Proximal femoral fracture 4 2 34 6 weeks 77 (12) 72 (13) .03** 0-4 0-2 05 80 (10) -73 (13) 70 (15)-75 (15) .009°** Massive venous bleeding 1 0 1 year 94 (8) 90 (10) .03** 1-0 97 (4)-91 (10) 90 (10)-90 (10) —.013°** Sciatic nerve palsy 1 0 WOMAC (SD) 1-0 Preoperative 47 (14) 48 (15) 87° Postoperative 50 (12)-46 (16) 48 (17)-48 (13) _—-.76” Infection 0 1 6 weeks 69 (16) 72 (15) 328 o-1 69 (18)-69 (12) 71 (16)-73 (14) 73° Aseptic loosening after component 4 2 34 1 year 82 (18) 81 (16) 718 revision 0-4 1-1 10 80 (22)-84 (13) 79 (19)-82 (12) _.75° Cup revision 0 1 OHS (SD) 1-0 Preoperative 40 (9) 40 (8) 98\" Stem revision 4 1 36 39 (8)-42 (9) 40 (9)-40 (7) 79” 0-4 o-1 A 6 weeks 36 (9) 36 (12) 66\" * Based on HHS, WOMAC, OHS, and SF-36 scores; ‘posterolateral;",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 7,
+      "element_id": "805fc3b41239a8853e3ccb6651c2d803",
+      "coordinates": "CoordinatesMetadata(points=((145.32101440429688, 191.58493041992188), (145.32101440429688, 978.1221313476562), (1496.7301025390625, 978.1221313476562), (1496.7301025390625, 191.58493041992188)), system=<unstructured.documents.coordinates.PixelSpace object at 0x317213410>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.644210",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf",
+      "is_table": true,
+      "image_path": "/Users/kunalgoswami/Documents/GitHub/MyCodes/extracted_images_Content/table-7-3.jpg",
+      "detection_class_prob": 0.7139038443565369
+    },
+    "html_content": "<table><thead><tr><th rowspan=\"2\">Scoring system</th><th colspan=\"2\">= Approach</th><th rowspan=\"2\">p Value*</th><th rowspan=\"2\">Complications</th><th colspan=\"2\">Approach</th><th rowspan=\"2\">p Valu</th></tr><tr><th>MIS PL'-AL?</th><th>Classic PL'-AL?</th><th>MIS PL'-AL?</th><th>Classic PL!-AL?</th></tr></thead><tbody><tr><td>Harris Hip Score</td><td>(SD)</td><td></td><td></td><td>Preoperative</td><td>6</td><td>2</td><td>08</td></tr><tr><td rowspan=\"2\">Preoperative</td><td>58 (16)</td><td>57 (12)</td><td>69\"</td><td></td><td>24</td><td>0-2</td><td>24</td></tr><tr><td>60 (16)-56 (15)</td><td>57 (13)-57 (12)</td><td>65°</td><td>Proximal femoral fracture</td><td>4</td><td>2</td><td>34</td></tr><tr><td rowspan=\"2\">6 weeks</td><td>77 (12)</td><td>72 (13)</td><td>.03**</td><td></td><td>04</td><td>0-2</td><td>05</td></tr><tr><td>80 (10) -73 (13)</td><td>70 (15)-75 (15)</td><td>.009°**</td><td>Massive venous bleeding</td><td>1</td><td>0</td><td></td></tr><tr><td rowspan=\"2\">1 year</td><td>94 (8)</td><td>90 (10)</td><td>.03**</td><td></td><td>1-0</td><td></td><td></td></tr><tr><td>97 (4)-91 (10)</td><td>90 (10)-90 (10)</td><td>—.013°**</td><td>Sciatic nerve palsy</td><td>1</td><td>0</td><td></td></tr><tr><td>WOMAC (SD)</td><td></td><td></td><td></td><td></td><td>1-0</td><td></td><td></td></tr><tr><td rowspan=\"2\">Preoperative</td><td>47 (14)</td><td>48 (15)</td><td>87°</td><td>Postoperative</td><td></td><td></td><td></td></tr><tr><td>50 (12)-46 (16)</td><td>48 (17)-48 (13)</td><td>—.76°</td><td>Infection</td><td>0</td><td>1</td><td></td></tr><tr><td rowspan=\"2\">6 weeks</td><td>69 (16)</td><td>72 (15)</td><td>32%</td><td></td><td></td><td>0-1</td><td></td></tr><tr><td>69 (18)-69 (12)</td><td>71 (16)-73 (14)</td><td>73°</td><td>Aseptic loosening after component</td><td>4</td><td>2</td><td>34</td></tr><tr><td rowspan=\"2\">1 year</td><td>82 (18)</td><td>81 (16)</td><td>718</td><td>revision</td><td>0-4</td><td>1-1</td><td>10</td></tr><tr><td>80 (22)-84 (13)</td><td>79 (19)-82 (12)</td><td>.75°</td><td>Cup revision</td><td>0</td><td>1</td><td></td></tr><tr><td colspan=\"8\">OHS (SD) 1-0</td></tr><tr><td rowspan=\"2\">Preoperative</td><td>40 (9)</td><td>40 (8)</td><td>98\"</td><td>Stem revision</td><td>4</td><td>1</td><td>36</td></tr><tr><td>39 (8)-42 (9)</td><td>40 (9)-40 (7)</td><td>79°</td><td rowspan=\"2\">* Based on HHS. WOMAC. OHS.</td><td>04</td><td>0-1</td><td>1</td></tr><tr><td>6 weeks</td><td>36 (9)</td><td>36 (12)</td><td>66\"</td><td>and SF-36</td><td>scores:</td><td>!posterolatera</td></tr></tbody></table>"
+  },
+  {
+    "id": "Content_100",
+    "type": "Text",
+    "text": "Scoring system",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 7,
+      "element_id": "9c9ba5f5ed57e90ee029d2bbc8da1fb6",
+      "coordinates": "CoordinatesMetadata(points=((141.73222222222225, 212.44797988888863), (141.73222222222225, 235.9707576666665), (288.2038548888889, 235.9707576666665), (288.2038548888889, 212.44797988888863)), system=<unstructured.documents.coordinates.PixelSpace object at 0x3172103b0>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.644216",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf"
+    }
+  },
+  {
+    "id": "Content_101",
+    "type": "Text",
+    "text": "Harris Hip Score (SD)",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 7,
+      "element_id": "d597a3a9ddde2c2d50b7a95e2a19c4c9",
+      "coordinates": "CoordinatesMetadata(points=((141.73222222222222, 345.99110944444453), (141.73222222222222, 369.5138872222224), (358.61223333333334, 369.5138872222224), (358.61223333333334, 345.99110944444453)), system=<unstructured.documents.coordinates.PixelSpace object at 0x317210110>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.644222",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf"
+    }
+  },
+  {
+    "id": "Content_102",
+    "type": "Text",
+    "text": "WOMAC (SD)",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 7,
+      "element_id": "70880c1ebeed99e2e5aad4d707afeadd",
+      "coordinates": "CoordinatesMetadata(points=((141.73222222222222, 593.8649983333335), (141.73222222222222, 617.3877761111113), (287.7451607222222, 617.3877761111113), (287.7451607222222, 593.8649983333335)), system=<unstructured.documents.coordinates.PixelSpace object at 0x317213ad0>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.644228",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf"
+    }
+  },
+  {
+    "id": "Content_103",
+    "type": "Text",
+    "text": "OHS (SD)",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 7,
+      "element_id": "51363ac630e4c835282c8ae28bb5303b",
+      "coordinates": "CoordinatesMetadata(points=((141.73222222222222, 841.896665), (141.73222222222222, 865.4194427777777), (241.91808505555557, 865.4194427777777), (241.91808505555557, 841.896665)), system=<unstructured.documents.coordinates.PixelSpace object at 0x317044ce0>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.644237",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf"
+    }
+  },
+  {
+    "id": "Content_104",
+    "type": "Text",
+    "text": "p Valuea",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 7,
+      "element_id": "3414697bf26947a2e1ead31fa6a0cbdf",
+      "coordinates": "CoordinatesMetadata(points=((1427.8731010000001, 208.1948425000001), (1427.8731010000001, 235.9707576666665), (1511.8224916666666, 235.9707576666665), (1511.8224916666666, 208.1948425000001)), system=<unstructured.documents.coordinates.PixelSpace object at 0x317210590>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.644243",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf"
+    }
+  },
+  {
+    "id": "Content_105",
+    "type": "Text",
+    "text": "34 (8)–37 (9)",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 7,
+      "element_id": "e59a152e8e085a55aeedf58c906b5abb",
+      "coordinates": "CoordinatesMetadata(points=((328.6602362222222, 983.6281918333333), (328.6602362222222, 1007.150969611111), (458.1366619444444, 1007.150969611111), (458.1366619444444, 983.6281918333333)), system=<unstructured.documents.coordinates.PixelSpace object at 0x31707aae0>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.644249",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf"
+    }
+  },
+  {
+    "id": "Content_106",
+    "type": "Text",
+    "text": "36 (11)–37 (13)",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 7,
+      "element_id": "1a91fb2e2d84e2c9a56269f72ffefd42",
+      "coordinates": "CoordinatesMetadata(points=((525.9834098888889, 983.6281918333333), (525.9834098888889, 1007.150969611111), (678.874408611111, 1007.150969611111), (678.874408611111, 983.6281918333333)), system=<unstructured.documents.coordinates.PixelSpace object at 0x17ad07cb0>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.644255",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf"
+    }
+  },
+  {
+    "id": "Content_107",
+    "type": "Text",
+    "text": ".62b",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 7,
+      "element_id": "5d70bcf21cae100d2a7c3634ee77bfcd",
+      "coordinates": "CoordinatesMetadata(points=((719.2125, 979.2181758333332), (719.2125, 1007.1516649999999), (757.4819444444444, 1007.1516649999999), (757.4819444444444, 979.2181758333332)), system=<unstructured.documents.coordinates.PixelSpace object at 0x31715aa80>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.644261",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf"
+    }
+  },
+  {
+    "id": "Content_108",
+    "type": "NarrativeText",
+    "text": "* Based on HHS, WOMAC, OHS, and SF-36 scores; 1posterolateral; 2anterolateral; aFisher’s exact test.",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 7,
+      "element_id": "b2c147321631b238620659c84a79de88",
+      "coordinates": "CoordinatesMetadata(points=((850.15673828125, 954.8090091666666), (850.15673828125, 1011.1939086914062), (1521.991455078125, 1011.1939086914062), (1521.991455078125, 954.8090091666666)), system=<unstructured.documents.coordinates.PixelSpace object at 0x17ca02540>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.644267",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf",
+      "detection_class_prob": 0.7880385518074036
+    }
+  },
+  {
+    "id": "Content_109",
+    "type": "Text",
+    "text": "1 year",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 7,
+      "element_id": "b065d71790f7290857998941fd7fe01c",
+      "coordinates": "CoordinatesMetadata(points=((157.4802777777778, 1019.0619427777777), (157.4802777777778, 1042.5847205555554), (217.6327251111111, 1042.5847205555554), (217.6327251111111, 1019.0619427777777)), system=<unstructured.documents.coordinates.PixelSpace object at 0x17ad07da0>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.644279",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf"
+    }
+  },
+  {
+    "id": "Content_110",
+    "type": "Text",
+    "text": "24 (15)",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 7,
+      "element_id": "41ad2b8fb6b94bde1fa07c609d9a8448",
+      "coordinates": "CoordinatesMetadata(points=((328.6625885, 1019.0619427777777), (328.6625885, 1042.5847205555554), (399.19093311111106, 1042.5847205555554), (399.19093311111106, 1019.0619427777777)), system=<unstructured.documents.coordinates.PixelSpace object at 0x17ad07890>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.644285",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf"
+    }
+  },
+  {
+    "id": "Content_111",
+    "type": "Text",
+    "text": "25 (12)",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 7,
+      "element_id": "597321ba377bc6564c5364ccc1ccdf47",
+      "coordinates": "CoordinatesMetadata(points=((525.9834098888889, 1019.0619427777777), (525.9834098888889, 1042.5847205555554), (596.5117544999999, 1042.5847205555554), (596.5117544999999, 1019.0619427777777)), system=<unstructured.documents.coordinates.PixelSpace object at 0x17c9f4c50>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.644294",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf"
+    }
+  },
+  {
+    "id": "Content_112",
+    "type": "Text",
+    "text": ".81a",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 7,
+      "element_id": "bc1b27b0e7a2920be027959293b1c376",
+      "coordinates": "CoordinatesMetadata(points=((719.2112679444444, 1014.6515091666666), (719.2112679444444, 1042.5847205555554), (756.5469361111109, 1042.5847205555554), (756.5469361111109, 1014.6515091666666)), system=<unstructured.documents.coordinates.PixelSpace object at 0x17ad07e00>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.644300",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf"
+    }
+  },
+  {
+    "id": "Content_113",
+    "type": "Text",
+    "text": "26 (19)– 21 (8)",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 7,
+      "element_id": "41c89be42da373798af1ff52797ebdd9",
+      "coordinates": "CoordinatesMetadata(points=((328.6602362222222, 1054.4943029444444), (328.6602362222222, 1078.017080722222), (477.66527205555553, 1078.017080722222), (477.66527205555553, 1054.4943029444444)), system=<unstructured.documents.coordinates.PixelSpace object at 0x3902d3080>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.644306",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf"
+    }
+  },
+  {
+    "id": "Content_114",
+    "type": "Text",
+    "text": "27 (14)–23 (7)",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 7,
+      "element_id": "32ec38ee314f30660a67fb59860a878b",
+      "coordinates": "CoordinatesMetadata(points=((525.9834098888889, 1054.4943029444444), (525.9834098888889, 1078.017080722222), (667.1130197222222, 1078.017080722222), (667.1130197222222, 1054.4943029444444)), system=<unstructured.documents.coordinates.PixelSpace object at 0x3902d18b0>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.644312",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf"
+    }
+  },
+  {
+    "id": "Content_115",
+    "type": "Text",
+    "text": ".38b",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 7,
+      "element_id": "7bc7788ea82e927f10376e1a5bbb846e",
+      "coordinates": "CoordinatesMetadata(points=((719.2125, 1050.0845647222222), (719.2125, 1078.0177761111108), (757.4819444444444, 1078.0177761111108), (757.4819444444444, 1050.0845647222222)), system=<unstructured.documents.coordinates.PixelSpace object at 0x3170aed80>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.644318",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf"
+    }
+  },
+  {
+    "id": "Content_116",
+    "type": "Text",
+    "text": "SF-36 (SD)",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 7,
+      "element_id": "9adc206d66101883ad37cbdb85d01854",
+      "coordinates": "CoordinatesMetadata(points=((141.73222222222222, 1089.7705538888888), (141.73222222222222, 1113.2933316666665), (252.4680508888889, 1113.2933316666665), (252.4680508888889, 1089.7705538888888)), system=<unstructured.documents.coordinates.PixelSpace object at 0x3902d1f40>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.644324",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf"
+    }
+  },
+  {
+    "id": "Content_117",
+    "type": "Text",
+    "text": "Preoperative",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 7,
+      "element_id": "c3626dd6b068296b8b3665f617c2f27a",
+      "coordinates": "CoordinatesMetadata(points=((157.48072194444444, 1125.2029140555555), (157.48072194444444, 1148.7256918333333), (276.6941597222222, 1148.7256918333333), (276.6941597222222, 1125.2029140555555)), system=<unstructured.documents.coordinates.PixelSpace object at 0x3902d0ec0>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.644330",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf"
+    }
+  },
+  {
+    "id": "Content_118",
+    "type": "Text",
+    "text": "56 (15)",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 7,
+      "element_id": "8caf008d4ced4c67f7fb09c7fc7bf29b",
+      "coordinates": "CoordinatesMetadata(points=((328.66303266666665, 1125.2029140555555), (328.66303266666665, 1148.7256918333333), (399.1913772777778, 1148.7256918333333), (399.1913772777778, 1125.2029140555555)), system=<unstructured.documents.coordinates.PixelSpace object at 0x3902d22d0>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.644336",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf"
+    }
+  },
+  {
+    "id": "Content_119",
+    "type": "Text",
+    "text": "58 (14)",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 7,
+      "element_id": "051d98f471bdca18c745770c31617242",
+      "coordinates": "CoordinatesMetadata(points=((525.9838540555555, 1125.2029140555555), (525.9838540555555, 1148.7256918333333), (596.5121986666667, 1148.7256918333333), (596.5121986666667, 1125.2029140555555)), system=<unstructured.documents.coordinates.PixelSpace object at 0x3902d3b30>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.644342",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf"
+    }
+  },
+  {
+    "id": "Content_120",
+    "type": "Text",
+    "text": ".50a",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 7,
+      "element_id": "c4fd921101f56cfc52521b632e5392d9",
+      "coordinates": "CoordinatesMetadata(points=((719.211712111111, 1120.9506758333332), (719.211712111111, 1148.7256918333333), (756.5469361111109, 1148.7256918333333), (756.5469361111109, 1120.9506758333332)), system=<unstructured.documents.coordinates.PixelSpace object at 0x3902d2750>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.644348",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf"
+    }
+  },
+  {
+    "id": "Content_121",
+    "type": "Text",
+    "text": "60 (15)–53 (14)",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 7,
+      "element_id": "54da7df0f53bd63ae5ddcd9bf6ea3a0e",
+      "coordinates": "CoordinatesMetadata(points=((328.66068038888886, 1160.6352742222223), (328.66068038888886, 1184.158052), (481.55167911111107, 1184.158052), (481.55167911111107, 1160.6352742222223)), system=<unstructured.documents.coordinates.PixelSpace object at 0x3902d07d0>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.644354",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf"
+    }
+  },
+  {
+    "id": "Content_122",
+    "type": "Text",
+    "text": "58 (15)–58 (14)",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 7,
+      "element_id": "b4ca46ee357f65d2f67bdcbdfa1fef63",
+      "coordinates": "CoordinatesMetadata(points=((525.9838540555555, 1160.6352742222223), (525.9838540555555, 1184.158052), (678.8748527777777, 1184.158052), (678.8748527777777, 1160.6352742222223)), system=<unstructured.documents.coordinates.PixelSpace object at 0x3902d2420>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.644360",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf"
+    }
+  },
+  {
+    "id": "Content_123",
+    "type": "Text",
+    "text": ".31b",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 7,
+      "element_id": "21c8878e9e6e3cdf83f9127c11d46899",
+      "coordinates": "CoordinatesMetadata(points=((719.2125, 1156.383731388889), (719.2125, 1184.1594427777777), (757.4819444444444, 1184.1594427777777), (757.4819444444444, 1156.383731388889)), system=<unstructured.documents.coordinates.PixelSpace object at 0x3902d3200>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.644366",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf"
+    }
+  },
+  {
+    "id": "Content_124",
+    "type": "Text",
+    "text": "6 weeks",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 7,
+      "element_id": "f0871c858141fd6f9c4961b6267ac256",
+      "coordinates": "CoordinatesMetadata(points=((157.4802777777778, 1196.0697205555555), (157.4802777777778, 1219.5924983333332), (235.74526399999996, 1219.5924983333332), (235.74526399999996, 1196.0697205555555)), system=<unstructured.documents.coordinates.PixelSpace object at 0x3902d2000>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.644372",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf"
+    }
+  },
+  {
+    "id": "Content_125",
+    "type": "Text",
+    "text": "67 (14)",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 7,
+      "element_id": "70754889298ac3ed1921d2bd900893bf",
+      "coordinates": "CoordinatesMetadata(points=((328.6625885, 1196.0697205555555), (328.6625885, 1219.5924983333332), (399.19093311111106, 1219.5924983333332), (399.19093311111106, 1196.0697205555555)), system=<unstructured.documents.coordinates.PixelSpace object at 0x3902d31a0>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.644378",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf"
+    }
+  },
+  {
+    "id": "Content_126",
+    "type": "Text",
+    "text": "61 (16)",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 7,
+      "element_id": "ae8925cca6cd9f1da23871d24c930558",
+      "coordinates": "CoordinatesMetadata(points=((525.9834098888889, 1196.0697205555555), (525.9834098888889, 1219.5924983333332), (596.5117544999999, 1219.5924983333332), (596.5117544999999, 1196.0697205555555)), system=<unstructured.documents.coordinates.PixelSpace object at 0x3902d3170>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.644384",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf"
+    }
+  },
+  {
+    "id": "Content_127",
+    "type": "Text",
+    "text": "03",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 7,
+      "element_id": "a7f856646fd760501f00cb72a3ab804e",
+      "coordinates": "CoordinatesMetadata(points=((719.2112679444444, 1191.6599841666666), (719.2112679444444, 1219.5924983333332), (765.3554202777777, 1219.5924983333332), (765.3554202777777, 1191.6599841666666)), system=<unstructured.documents.coordinates.PixelSpace object at 0x3902d01d0>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.644390",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf"
+    }
+  },
+  {
+    "id": "Content_128",
+    "type": "Text",
+    "text": "71 (12)–63 (15)",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 7,
+      "element_id": "7234771f6b1ab5287e9aac720bdc61d8",
+      "coordinates": "CoordinatesMetadata(points=((328.6602362222222, 1231.5020807222222), (328.6602362222222, 1255.0248585), (481.55123494444433, 1255.0248585), (481.55123494444433, 1231.5020807222222)), system=<unstructured.documents.coordinates.PixelSpace object at 0x3902d1ac0>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.644396",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf"
+    }
+  },
+  {
+    "id": "Content_129",
+    "type": "Text",
+    "text": "61 (15)–62 (17)",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 7,
+      "element_id": "837512b1050332b281b1d22851d479f3",
+      "coordinates": "CoordinatesMetadata(points=((525.9834098888889, 1231.5020807222222), (525.9834098888889, 1255.0248585), (678.874408611111, 1255.0248585), (678.874408611111, 1231.5020807222222)), system=<unstructured.documents.coordinates.PixelSpace object at 0x3902d0aa0>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.644406",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf"
+    }
+  },
+  {
+    "id": "Content_130",
+    "type": "Text",
+    "text": "04°\"",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 7,
+      "element_id": "e412ea1ec24aae3b6053bcd1ccc37149",
+      "coordinates": "CoordinatesMetadata(points=((719.2125, 1227.093039722222), (719.2125, 1255.0255538888887), (775.1218469444443, 1255.0255538888887), (775.1218469444443, 1227.093039722222)), system=<unstructured.documents.coordinates.PixelSpace object at 0x3902d0d40>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.644412",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf"
+    }
+  },
+  {
+    "id": "Content_131",
+    "type": "Text",
+    "text": "1 year",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 7,
+      "element_id": "01674742814ded8ffa53ccf16c68e331",
+      "coordinates": "CoordinatesMetadata(points=((157.4802777777778, 1266.9358316666667), (157.4802777777778, 1290.4586094444442), (217.6327251111111, 1290.4586094444442), (217.6327251111111, 1266.9358316666667)), system=<unstructured.documents.coordinates.PixelSpace object at 0x3902d2390>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.644418",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf"
+    }
+  },
+  {
+    "id": "Content_132",
+    "type": "Text",
+    "text": "80 (19)",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 7,
+      "element_id": "6a3f33b65a4dc3c24bb267eaac98bf8f",
+      "coordinates": "CoordinatesMetadata(points=((328.6625885, 1266.9358316666667), (328.6625885, 1290.4586094444442), (399.19093311111106, 1290.4586094444442), (399.19093311111106, 1266.9358316666667)), system=<unstructured.documents.coordinates.PixelSpace object at 0x3902d3800>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.644424",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf"
+    }
+  },
+  {
+    "id": "Content_133",
+    "type": "Text",
+    "text": "80 (16)",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 7,
+      "element_id": "2441f357e4d74fe4790ff4d521981600",
+      "coordinates": "CoordinatesMetadata(points=((525.9834098888889, 1266.9358316666667), (525.9834098888889, 1290.4586094444442), (596.5117544999999, 1290.4586094444442), (596.5117544999999, 1266.9358316666667)), system=<unstructured.documents.coordinates.PixelSpace object at 0x3902e1820>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.644430",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf"
+    }
+  },
+  {
+    "id": "Content_134",
+    "type": "Text",
+    "text": ".99a",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 7,
+      "element_id": "b4911a042c120a2b63f0279aee50640b",
+      "coordinates": "CoordinatesMetadata(points=((719.2112679444444, 1262.6828980555554), (719.2112679444444, 1290.4586094444442), (756.5469361111109, 1290.4586094444442), (756.5469361111109, 1262.6828980555554)), system=<unstructured.documents.coordinates.PixelSpace object at 0x3902d00e0>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.644436",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf"
+    }
+  },
+  {
+    "id": "Content_135",
+    "type": "Text",
+    "text": "81 (15)–79 (23)",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 7,
+      "element_id": "349b6be04ae50fe53a6cdf9aa7fc32b1",
+      "coordinates": "CoordinatesMetadata(points=((328.6602362222222, 1302.3681918333332), (328.6602362222222, 1325.890969611111), (481.55123494444433, 1325.890969611111), (481.55123494444433, 1302.3681918333332)), system=<unstructured.documents.coordinates.PixelSpace object at 0x3902e3bc0>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.644442",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf"
+    }
+  },
+  {
+    "id": "Content_136",
+    "type": "Text",
+    "text": "75 (20)–86 (7)",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 7,
+      "element_id": "150569397179fd01d076b92b9e7663a0",
+      "coordinates": "CoordinatesMetadata(points=((525.9834098888889, 1302.3681918333332), (525.9834098888889, 1325.890969611111), (667.1130197222222, 1325.890969611111), (667.1130197222222, 1302.3681918333332)), system=<unstructured.documents.coordinates.PixelSpace object at 0x3902e0140>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.644448",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf"
+    }
+  },
+  {
+    "id": "Content_137",
+    "type": "Text",
+    "text": ".11b",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 7,
+      "element_id": "17cee448ef85b96e1e0079453f8b9a26",
+      "coordinates": "CoordinatesMetadata(points=((719.2125, 1298.115953611111), (719.2125, 1325.8916649999999), (757.4819444444444, 1325.8916649999999), (757.4819444444444, 1298.115953611111)), system=<unstructured.documents.coordinates.PixelSpace object at 0x3902e18b0>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.644454",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf"
+    }
+  },
+  {
+    "id": "Content_138",
+    "type": "Text",
+    "text": "1 posterolateral; 2anterolateral; aindependent Student t-test; bone-way",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 7,
+      "element_id": "0bd94e4dc60c07ace14c0315c59f7945",
+      "coordinates": "CoordinatesMetadata(points=((141.73485277777772, 1344.4151098055554), (141.73485277777772, 1372.3483316666666), (803.0831916666667, 1372.3483316666666), (803.0831916666667, 1344.4151098055554)), system=<unstructured.documents.coordinates.PixelSpace object at 0x3902e30b0>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.644460",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf"
+    }
+  },
+  {
+    "id": "Content_139",
+    "type": "FigureCaption",
+    "text": "posterolateral; anterolateral; “independent Student t-test; Pone-way ANOVA with Bonferroni correction; t statistically significant; sta. tistically significant: PL-MIS vs AL-MIS, PL-CLASS and AL- CLASS.",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 7,
+      "element_id": "8ffe9658b3e7014486179141f3a5dbbe",
+      "coordinates": "CoordinatesMetadata(points=((141.73323761111112, 1351.926025390625), (141.73323761111112, 1455.3411738333332), (803.1475477777778, 1455.3411738333332), (803.1475477777778, 1351.926025390625)), system=<unstructured.documents.coordinates.PixelSpace object at 0x3902e3d40>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.644466",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf",
+      "detection_class_prob": 0.9236156940460205
+    }
+  },
+  {
+    "id": "Content_140",
+    "type": "NarrativeText",
+    "text": "Our patient population was conﬁned to individuals younger than 75 years or with a BMI less than 30 kg/m2. These inclusion criteria were based on the premise that patients who receive a noncemented total hip prosthesis should have a biologic age and bone quality of individuals younger than 75 years [13]. Sculco et al. [23] postulated that individuals with a BMI greater than 30 kg/m2 may not be candidates for MIS because of the impaired view of the anatomic landmarks during surgery. Because the surgeons in our study were at the beginning of their learning curve, patients with a BMI greater than 30 kg/m2 were not included in this study. However, no effect of BMI or thigh circumference was found in our study population.",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 7,
+      "element_id": "281b0b95910ed221084fd60d1042ad22",
+      "coordinates": "CoordinatesMetadata(points=((850.3885645555554, 1060.0573529444443), (850.3885645555554, 1503.6937255859375), (1517.1951904296875, 1503.6937255859375), (1517.1951904296875, 1060.0573529444443)), system=<unstructured.documents.coordinates.PixelSpace object at 0x3902d3740>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.644472",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf",
+      "detection_class_prob": 0.9527994990348816
+    }
+  },
+  {
+    "id": "Content_141",
+    "type": "NarrativeText",
+    "text": "complication rate and reported side effects into consider- ation, one cannot ignore the potential risks that seem to be related to the AL-MIS approach.",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 7,
+      "element_id": "ea218b5e7d7ea36098503ca0765b76fe",
+      "coordinates": "CoordinatesMetadata(points=((141.73222222222222, 1543.2130116666665), (141.73222222222222, 1640.0190423888887), (803.0551449999998, 1640.0190423888887), (803.0551449999998, 1543.2130116666665)), system=<unstructured.documents.coordinates.PixelSpace object at 0x3902e32f0>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.644478",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf",
+      "detection_class_prob": 0.9351997971534729
+    }
+  },
+  {
+    "id": "Content_142",
+    "type": "NarrativeText",
+    "text": "Positioning of the components is of utmost importance in hip arthroplasty [1]. One concern with minimally inva- sive approaches is the lack of exposure could lead to less reliable positioning. We specifically addressed this issue in our radiologic followup and we observed no statistical differences. Contrary to our findings, Teet et al. [25] observed a significantly increased proportion of stems deviating greater than 2° from the neutral position in varus direction for THAs performed through the PL-MIS approach compared with PL-CLASS.",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 7,
+      "element_id": "0a0d2dd5746ac9914b4bfc47f981ba9c",
+      "coordinates": "CoordinatesMetadata(points=((141.1726837158203, 1646.9900949999997), (141.1726837158203, 1985.9952338888888), (807.3884887695312, 1985.9952338888888), (807.3884887695312, 1646.9900949999997)), system=<unstructured.documents.coordinates.PixelSpace object at 0x3902e3500>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.644486",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf",
+      "detection_class_prob": 0.9576438069343567
+    }
+  },
+  {
+    "id": "Content_143",
+    "type": "NarrativeText",
+    "text": "Our study reveals a statistically signiﬁcant increased HHS for patients who underwent PL-MIS and AL-MIS when compared with HSS for patients who underwent the classic technique after 6 weeks and 1 year postoperatively. The scores for the PL-MIS group were higher than those of the other groups. However, the observed small difference in HHSs lacks clinical relevance. A high rate of perioper- ative complications followed by early stem revisions and higher operative times were observed in patients who had an anterolateral minimally invasive approach. Although this rate did not reach a statistical level, we are concerned about this rate and its possible implications. Complication risk and operative time decreased as experience with MIS was gained. Relatively inexperienced surgeons must",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 7,
+      "element_id": "7c3280883834d6a1c133cbbd6cd9aff8",
+      "coordinates": "CoordinatesMetadata(points=((850.3970416666667, 1509.6673172222222), (850.3970416666667, 1990.0341796875), (1515.89697265625, 1990.0341796875), (1515.89697265625, 1509.6673172222222)), system=<unstructured.documents.coordinates.PixelSpace object at 0x3902e2a50>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.644493",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf",
+      "detection_class_prob": 0.9499194622039795
+    }
+  },
+  {
+    "id": "Content_144",
+    "type": "Text",
+    "text": "123",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 7,
+      "element_id": "67ea6de7e6fd702ed304a8724bbbd106",
+      "coordinates": "CoordinatesMetadata(points=((145.66916666666665, 2028.8822222222223), (145.66916666666665, 2070.393333333333), (256.2962777777778, 2070.393333333333), (256.2962777777778, 2028.8822222222223)), system=<unstructured.documents.coordinates.PixelSpace object at 0x3902e25d0>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.644498",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf"
+    }
+  },
+  {
+    "id": "Content_145",
+    "type": "PageBreak",
+    "text": "",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": null,
+      "element_id": "59e6fb17b3f7c30871a3f571919a6dc1",
+      "coordinates": null,
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.644505",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf"
+    }
+  },
+  {
+    "id": "Content_146",
+    "type": "Header",
+    "text": "Volume 469, Number 1, January 2011",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 8,
+      "element_id": "ffa09998838d8e5de24152f9b8723996",
+      "coordinates": "CoordinatesMetadata(points=((141.73222222222222, 92.60527611111102), (141.73222222222222, 116.14717864990234), (513.1874629444444, 116.14717864990234), (513.1874629444444, 92.60527611111102)), system=<unstructured.documents.coordinates.PixelSpace object at 0x317210ce0>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.644511",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf",
+      "detection_class_prob": 0.9087303876876831
+    }
+  },
+  {
+    "id": "Content_147",
+    "type": "Header",
+    "text": "Minimally Invasive versus Classic Procedures 207",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 8,
+      "element_id": "db1f33ffb10e4adeea52eb5054289420",
+      "coordinates": "CoordinatesMetadata(points=((997.7070922851562, 92.60527611111102), (997.7070922851562, 116.30067443847656), (1511.821118444444, 116.30067443847656), (1511.821118444444, 92.60527611111102)), system=<unstructured.documents.coordinates.PixelSpace object at 0x317210560>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.644517",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf",
+      "detection_class_prob": 0.891075849533081
+    }
+  },
+  {
+    "id": "Content_148",
+    "type": "NarrativeText",
+    "text": "Table 5. Radiographic measures",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 8,
+      "element_id": "c16cd3c87548a838148db94737e11596",
+      "coordinates": "CoordinatesMetadata(points=((141.73222222222222, 166.65383611111096), (141.73222222222222, 190.45888722222216), (464.0303649902344, 190.45888722222216), (464.0303649902344, 166.65383611111096)), system=<unstructured.documents.coordinates.PixelSpace object at 0x317210080>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.644523",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf",
+      "detection_class_prob": 0.6063246130943298
+    }
+  },
+  {
+    "id": "Content_149",
+    "type": "Text",
+    "text": "Radiographic measures",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 8,
+      "element_id": "6cbf796d0a6f52e086ff74548d42cdab",
+      "coordinates": "CoordinatesMetadata(points=((141.73222222222225, 212.44797988888863), (141.73222222222225, 235.9707576666665), (364.3165069444444, 235.9707576666665), (364.3165069444444, 212.44797988888863)), system=<unstructured.documents.coordinates.PixelSpace object at 0x31715b8c0>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.644529",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf"
+    }
+  },
+  {
+    "id": "Content_150",
+    "type": "Text",
+    "text": "Approach",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 8,
+      "element_id": "513a36d6ef9efb825724bbf377549dc1",
+      "coordinates": "CoordinatesMetadata(points=((686.6138466666666, 212.44797988888863), (686.6138466666666, 235.9707576666665), (779.411205, 235.9707576666665), (779.411205, 212.44797988888863)), system=<unstructured.documents.coordinates.PixelSpace object at 0x17ad07b30>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.644535",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf"
+    }
+  },
+  {
+    "id": "Content_151",
+    "type": "Table",
+    "text": "Radiographic measures Approach p MIS Classic PL'-AL? PL'-AL? Stem alignment (°) (SD) 2 (2) 2 (2) 72° 3 (2)-1 (2) 2 (2)-2 (2) 08 Cup inclination (°) (SD) 47 (9) 47 (7) 55° 50 (9)-45 (9) 50 (6)-43 (6) < .oo1*t Grading of inclination (Sarmiento) (%) Grade 1 6 (10) 4 (7) 49° 2 (7)+4 (14) 0-4 (14) 18° Grade 2 41 (68) 49 (82) 08° 21 (70)-20(70) 25 (83)-24 (80) 39° Grade 3 12 (20) 6 (10) 13° 7 (23)-5 (16) 5 (17)-1 (6) .17° Leg length discrepancy (mm) (SD) 0.1 (8) —0.5 (6) 64\" 1.5 (7)-1.3 (9) —0.5 (6) — 0.5 (7) 47? Periarticular ossification (Brooker) (%) Grade 1 11 (18) 8 (13) Ble 3 (10)-8 (27) 4 (13)-4 (13) 27° Grade 2 3 (5) 2 (3) 50° 1 (3)-2 (6) 0-2 (6) 49° Grade 3 0 3 (5) 12° 0-3 (10) o2*",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 8,
+      "element_id": "ddcfa1b5776da2e31fa2085238a60d03",
+      "coordinates": "CoordinatesMetadata(points=((143.82211303710938, 224.2381591796875), (143.82211303710938, 1047.8897705078125), (1513.9722900390625, 1047.8897705078125), (1513.9722900390625, 224.2381591796875)), system=<unstructured.documents.coordinates.PixelSpace object at 0x31711fc50>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.644542",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf",
+      "is_table": true,
+      "image_path": "/Users/kunalgoswami/Documents/GitHub/MyCodes/extracted_images_Content/table-8-4.jpg",
+      "detection_class_prob": 0.9295812249183655
+    },
+    "html_content": "<table><thead><tr><th></th><th>MIS PL'-AL?</th><th>Classic PL'-AL?</th><th></th></tr></thead><tbody><tr><td rowspan=\"2\">Stem alignment (°) (SD)</td><td>2 (2)</td><td>2 (2)</td><td>72°</td></tr><tr><td>3 (2)-1 (2)</td><td>2 (2)-2 (2)</td><td>08</td></tr><tr><td rowspan=\"2\">Cup inclination (°) (SD)</td><td>47 (9)</td><td>47 (7)</td><td>55°</td></tr><tr><td>50 (9)-45 (9)</td><td>50 (6)-43 (6)</td><td>&lt; .oo1*t</td></tr><tr><td colspan=\"4\">Grading of inclination (Sarmiento) (%)</td></tr><tr><td rowspan=\"2\">Grade 1</td><td>6 (10)</td><td>4 (7)</td><td>49°</td></tr><tr><td>2 (7)+4 (14)</td><td>0-4 (14)</td><td>18°</td></tr><tr><td rowspan=\"2\">Grade 2</td><td>41 (68)</td><td>49 (82)</td><td>08°</td></tr><tr><td>21 (70)-20(70)</td><td>25 (83)-24 (80)</td><td>39°</td></tr><tr><td rowspan=\"2\">Grade 3</td><td>12 (20)</td><td>6 (10)</td><td>13°</td></tr><tr><td>7 (23)-5 (16)</td><td>5 (17)-1 (6)</td><td>.17°</td></tr><tr><td rowspan=\"2\">Leg length discrepancy (mm) (SD)</td><td>0.1 (8)</td><td>—0.5 (6)</td><td>64\"</td></tr><tr><td>1.5 (7)-1.3 (9)</td><td>—0.5 (6) — 0.5 (7)</td><td>47?</td></tr><tr><td colspan=\"4\">Periarticular ossification (Brooker) (%)</td></tr><tr><td rowspan=\"2\">Grade 1</td><td>11 (18)</td><td>8 (13)</td><td>Ble</td></tr><tr><td>3 (10)-8 (27)</td><td>4 (13)-4 (13)</td><td>27°</td></tr><tr><td rowspan=\"2\">Grade 2</td><td>3 (5)</td><td>2 (3)</td><td>50°</td></tr><tr><td>1 (3)-2 (6)</td><td>0-2 (6)</td><td>49°</td></tr><tr><td rowspan=\"2\">Grade 3</td><td>0</td><td>3 (5)</td><td>12°</td></tr><tr><td></td><td>0-3 (10)</td><td>o2*</td></tr></tbody></table>"
+  },
+  {
+    "id": "Content_152",
+    "type": "Text",
+    "text": "p Value",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 8,
+      "element_id": "44d9436844d29f3f7acd2a6f74ecb7b4",
+      "coordinates": "CoordinatesMetadata(points=((1420.6280135555553, 212.44797988888863), (1420.6280135555553, 235.9707576666665), (1496.6042335, 235.9707576666665), (1496.6042335, 212.44797988888863)), system=<unstructured.documents.coordinates.PixelSpace object at 0x17ad07e30>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.644549",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf"
+    }
+  },
+  {
+    "id": "Content_153",
+    "type": "NarrativeText",
+    "text": "' posterolateral; 7anterolateral; ‘independent Student t-test; !one-way ANOVA with Bonferroni correction; ‘chi square test; ‘statistically sig- nificant; “statistically significant PL-MIS vs AL-CLASS and PL-CLASS vs AL-CLASS.",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 8,
+      "element_id": "99ca2419a9d976b1ea21ae0042c11215",
+      "coordinates": "CoordinatesMetadata(points=((134.0689239501953, 1060.9513730555557), (134.0689239501953, 1117.6495361328125), (1520.1888427734375, 1117.6495361328125), (1520.1888427734375, 1060.9513730555557)), system=<unstructured.documents.coordinates.PixelSpace object at 0x3902d2e40>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.644555",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf",
+      "detection_class_prob": 0.8631089925765991
+    }
+  },
+  {
+    "id": "Content_154",
+    "type": "NarrativeText",
+    "text": "carefully weigh the advantages and disadvantages of MIS for each patient before deciding on a speciﬁc THA approach. The posterolateral minimally invasive approach generates the most signiﬁcant statistical improvement among the four tested subgroup modalities.",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 8,
+      "element_id": "595e2bd99076cdfeec383311c7e64ffb",
+      "coordinates": "CoordinatesMetadata(points=((141.67930603027344, 1204.4730116666667), (141.67930603027344, 1370.411184222222), (809.1533813476562, 1370.411184222222), (809.1533813476562, 1204.4730116666667)), system=<unstructured.documents.coordinates.PixelSpace object at 0x3902d28d0>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.644561",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf",
+      "detection_class_prob": 0.9507204294204712
+    }
+  },
+  {
+    "id": "Content_155",
+    "type": "NarrativeText",
+    "text": "Acknowledgments We thank N.J.A. Tulp, J.J. Rondhuis, C. Van Egmond, A.K. Mostert, and A.J.M. Janus for perfoming the opera- tions and completing the study forms.",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 8,
+      "element_id": "225738c00702508db687f367dc1ff7df",
+      "coordinates": "CoordinatesMetadata(points=((141.73222222222222, 1405.8660583333333), (141.73222222222222, 1485.1048875555555), (810.505615234375, 1485.1048875555555), (810.505615234375, 1405.8660583333333)), system=<unstructured.documents.coordinates.PixelSpace object at 0x3902d1790>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.644568",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf",
+      "detection_class_prob": 0.9331074953079224
+    }
+  },
+  {
+    "id": "Content_156",
+    "type": "NarrativeText",
+    "text": "Open Access This article is distributed under the terms of the Creative Commons Attribution Noncommercial License which per- mits any noncommercial use, distribution, and reproduction in any medium, provided the original author(s) and source are credited.",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 8,
+      "element_id": "65d8a9ab5c50b9b80b015c9e430c5489",
+      "coordinates": "CoordinatesMetadata(points=((141.73222222222222, 1516.2608067222225), (141.73222222222222, 1623.058922388889), (810.8922729492188, 1623.058922388889), (810.8922729492188, 1516.2608067222225)), system=<unstructured.documents.coordinates.PixelSpace object at 0x3902d26c0>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.644573",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf",
+      "detection_class_prob": 0.9384272694587708
+    }
+  },
+  {
+    "id": "Content_157",
+    "type": "ListItem",
+    "text": "3. Bennett D, Ogonda L, Elliot D, Humphreys L, Lawlor M, Beverland D. Comparison of immediate postoperative walking ability in patients receiving minimally invasive and standard- incision hip arthroplasty: a prospective blinded study. J Arthro- plasty. 2007;22:490–495.",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 8,
+      "element_id": "2626ad27c1c3abc8ed7de23364641903",
+      "coordinates": "CoordinatesMetadata(points=((858.3719482421875, 1204.2613635), (858.3719482421875, 1338.3364922777778), (1511.8214428333333, 1338.3364922777778), (1511.8214428333333, 1204.2613635)), system=<unstructured.documents.coordinates.PixelSpace object at 0x3902d1010>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.644580",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf",
+      "detection_class_prob": 0.9268393516540527
+    }
+  },
+  {
+    "id": "Content_158",
+    "type": "ListItem",
+    "text": "4. Brooker AF, Bowerman JW, Robinson RA, Riley LH Jr. Ectopic ossiﬁcationfollowingtotalhipreplacement:incidenceandamethod of classiﬁcation. J Bone Joint Surg Am. 1973;55;1629–1632.",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 8,
+      "element_id": "79eff0a51427bc0cbe3f61521a8d6149",
+      "coordinates": "CoordinatesMetadata(points=((858.94775390625, 1342.530603555556), (858.94775390625, 1421.4871594444446), (1512.4927978515625, 1421.4871594444446), (1512.4927978515625, 1342.530603555556)), system=<unstructured.documents.coordinates.PixelSpace object at 0x3902d0e90>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.644586",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf",
+      "detection_class_prob": 0.9255595803260803
+    }
+  },
+  {
+    "id": "Content_159",
+    "type": "ListItem",
+    "text": "5. Callaghan JJ, Salvati EA, Pellicci PM, Wilson PD Jr, Ranawat CS. Results of revision for mechanical failure after cemented total hip replacement, 1979 to 1982: a two to ﬁve-year follow-up. J Bone Joint Surg Am. 1985;67:1074–1085.",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 8,
+      "element_id": "fd5566e2b36bd5c0743666399c5f63cb",
+      "coordinates": "CoordinatesMetadata(points=((860.75341796875, 1425.5236681111114), (860.75341796875, 1532.1971130555557), (1516.3380126953125, 1532.1971130555557), (1516.3380126953125, 1425.5236681111114)), system=<unstructured.documents.coordinates.PixelSpace object at 0x3902d38f0>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.644591",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf",
+      "detection_class_prob": 0.9305325150489807
+    }
+  },
+  {
+    "id": "Content_160",
+    "type": "ListItem",
+    "text": "6. Chimento GF, Pavone V, Sharrock N, Kahn B, Cahill J, Sculco TP. Minimally invasive total hip arthroplasty: a prospective randomized study. J Arthroplasty. 2005;20:139–144.",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 8,
+      "element_id": "d7b0788e46f83dfc35fac0253bc0fed1",
+      "coordinates": "CoordinatesMetadata(points=((860.0460815429688, 1536.2336217222226), (860.0460815429688, 1615.1901776111113), (1516.5426025390625, 1615.1901776111113), (1516.5426025390625, 1536.2336217222226)), system=<unstructured.documents.coordinates.PixelSpace object at 0x3902d3b60>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.644597",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf",
+      "detection_class_prob": 0.9249012470245361
+    }
+  },
+  {
+    "id": "Content_161",
+    "type": "ListItem",
+    "text": "7. Dawson J, Fitzpatrick R, Carr A, Murray D. Questionnaire on the perceptions of patients about total hip replacement. J Bone Joint Surg Br. 1996;78:185–190.",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 8,
+      "element_id": "5889ae0245614d731abbe0c00deaa937",
+      "coordinates": "CoordinatesMetadata(points=((855.9838256835938, 1619.226686277778), (855.9838256835938, 1698.183242166667), (1517.68603515625, 1698.183242166667), (1517.68603515625, 1619.226686277778)), system=<unstructured.documents.coordinates.PixelSpace object at 0x3902e1be0>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.644603",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf",
+      "detection_class_prob": 0.9290463924407959
+    }
+  },
+  {
+    "id": "Content_162",
+    "type": "Title",
+    "text": "References",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 8,
+      "element_id": "84711348f0cfdb3776e6c1dc1db5e59d",
+      "coordinates": "CoordinatesMetadata(points=((141.5017547607422, 1725.0856472222222), (141.5017547607422, 1752.759536111111), (273.561767578125, 1752.759536111111), (273.561767578125, 1725.0856472222222)), system=<unstructured.documents.coordinates.PixelSpace object at 0x3902e2060>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.644609",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf",
+      "detection_class_prob": 0.8252127170562744
+    }
+  },
+  {
+    "id": "Content_163",
+    "type": "ListItem",
+    "text": "1. Barrack RL. Dislocation after total hip arthroplasty: implant design and orientation. J Am Acad Orthop Surg. 2003;11:89–99.",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 8,
+      "element_id": "8526ebfdd9ff6b0ddef37911c018db77",
+      "coordinates": "CoordinatesMetadata(points=((149.65032958984375, 1791.0299983333332), (149.65032958984375, 1842.136962890625), (803.1224893888888, 1842.136962890625), (803.1224893888888, 1791.0299983333332)), system=<unstructured.documents.coordinates.PixelSpace object at 0x3902e1c70>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.644615",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf",
+      "detection_class_prob": 0.9033665060997009
+    }
+  },
+  {
+    "id": "Content_164",
+    "type": "ListItem",
+    "text": "8. Dorr LD, Maheshwari AV, Long WT, Wan Z, Sirianni LE. Early pain relief and function after posterior minimally invasive and conventional total hip arthroplasty: a prospective, random- ized, blinded study. J Bone Joint Surg Am. 2007;89:1153– 1160.",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 8,
+      "element_id": "304fc54bb93de08778cb4bfe16880762",
+      "coordinates": "CoordinatesMetadata(points=((858.7687377929688, 1702.3773534444447), (858.7687377929688, 1836.6100848333335), (1511.88330078125, 1836.6100848333335), (1511.88330078125, 1702.3773534444447)), system=<unstructured.documents.coordinates.PixelSpace object at 0x3902e0e90>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.644623",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf",
+      "detection_class_prob": 0.93147873878479
+    }
+  },
+  {
+    "id": "Content_165",
+    "type": "ListItem",
+    "text": "2. Bellamy N, Buchanan WW, Goldsmith CH, Campbell J, Stitt LW. Validation study of WOMAC: a health status instrument for measuring clinically important patient relevant outcomes to antirheumatic drug therapy in patients with osteoarthritis of the hip or knee. J Rheumatol. 1988;15:1833–1840.",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 8,
+      "element_id": "5109bf570f64a9841b590f362c918aad",
+      "coordinates": "CoordinatesMetadata(points=((151.3614501953125, 1846.306173833333), (151.3614501953125, 1980.5389052222222), (809.7172241210938, 1980.5389052222222), (809.7172241210938, 1846.306173833333)), system=<unstructured.documents.coordinates.PixelSpace object at 0x3902e3ad0>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.644630",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf",
+      "detection_class_prob": 0.9214260578155518
+    }
+  },
+  {
+    "id": "Content_166",
+    "type": "ListItem",
+    "text": "9. Frndak PA, Mallory TH, Lombardi AV Jr. Translateral surgical approach to the hip: the abductor muscle ‘‘split’’. Clin Orthop Relat Res. 1993;295:135–141.",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 8,
+      "element_id": "a229892b881662f80bfe1ea4e7bd309a",
+      "coordinates": "CoordinatesMetadata(points=((859.0637817382812, 1840.6465935000003), (859.0637817382812, 1919.603149388889), (1514.3741455078125, 1919.603149388889), (1514.3741455078125, 1840.6465935000003)), system=<unstructured.documents.coordinates.PixelSpace object at 0x3902e36b0>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.644636",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf",
+      "detection_class_prob": 0.9292804002761841
+    }
+  },
+  {
+    "id": "Content_167",
+    "type": "ListItem",
+    "text": "10. Gibson A. Posterior exposure of the hip joint. J Bone Joint Surg Br. 1950;32:183–186.",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 8,
+      "element_id": "39ae2a4eea79344c16fd4d1146d2e3ec",
+      "coordinates": "CoordinatesMetadata(points=((850.3985681666669, 1923.5149873333335), (850.3985681666669, 1974.879324888889), (1517.39501953125, 1974.879324888889), (1517.39501953125, 1923.5149873333335)), system=<unstructured.documents.coordinates.PixelSpace object at 0x3902e0350>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.644642",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf",
+      "detection_class_prob": 0.9103808403015137
+    }
+  },
+  {
+    "id": "Content_168",
+    "type": "Text",
+    "text": "123",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 8,
+      "element_id": "16e4bc56ae8e1b769c2f0994f3e83521",
+      "coordinates": "CoordinatesMetadata(points=((1401.7319444444443, 2028.8822222222223), (1401.7319444444443, 2070.393333333333), (1512.3590555555554, 2070.393333333333), (1512.3590555555554, 2028.8822222222223)), system=<unstructured.documents.coordinates.PixelSpace object at 0x3902e1f70>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.644648",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf"
+    }
+  },
+  {
+    "id": "Content_169",
+    "type": "PageBreak",
+    "text": "",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": null,
+      "element_id": "59e6fb17b3f7c30871a3f571919a6dc1",
+      "coordinates": null,
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.644655",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf"
+    }
+  },
+  {
+    "id": "Content_170",
+    "type": "Header",
+    "text": "208 Goosen et al.",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 9,
+      "element_id": "65b88cae926ba038c18597feb50d654d",
+      "coordinates": "CoordinatesMetadata(points=((141.73222222222222, 92.60527611111102), (141.73222222222222, 116.12805388888887), (337.8086886666667, 116.12805388888887), (337.8086886666667, 92.60527611111102)), system=<unstructured.documents.coordinates.PixelSpace object at 0x3902d0c80>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.644660",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf",
+      "detection_class_prob": 0.8833739161491394
+    }
+  },
+  {
+    "id": "Content_171",
+    "type": "ListItem",
+    "text": "11. Harris WH. Traumatic arthritis of the hip after dislocation and acetabular fractures: treatment by mold arthroplasty. An end- result study using a new method of result evaluation. J Bone Joint Surg Am. 1969;51:737–755.",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 9,
+      "element_id": "fe7db9503f8361d901e104530b908b5b",
+      "coordinates": "CoordinatesMetadata(points=((141.73222222222222, 162.21166499999998), (141.73222222222222, 268.7275073333334), (804.5303955078125, 268.7275073333334), (804.5303955078125, 162.21166499999998)), system=<unstructured.documents.coordinates.PixelSpace object at 0x3902d3fb0>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.644666",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf",
+      "detection_class_prob": 0.9308108687400818
+    }
+  },
+  {
+    "id": "Content_172",
+    "type": "ListItem",
+    "text": "12. Hartzband MA. Posterolateral minimal incision for total hip replacement: technique and early results. Orthop Clin North Am. 2004;35:119–129.",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 9,
+      "element_id": "4f9096949c0f7a0c636e9710b3ef4337",
+      "coordinates": "CoordinatesMetadata(points=((141.73457449999998, 272.7640159999999), (141.73457449999998, 351.720571888889), (804.5769653320312, 351.720571888889), (804.5769653320312, 272.7640159999999)), system=<unstructured.documents.coordinates.PixelSpace object at 0x317211c70>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.644673",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf",
+      "detection_class_prob": 0.9269193410873413
+    }
+  },
+  {
+    "id": "Content_173",
+    "type": "ListItem",
+    "text": "13. Head WC, Cuellar AD, Emerson RH Jr, Peters PC Jr. Disease and speciﬁc considerations in total hip replacements. Curr Opin Rheumatol. 1992:4;199–203.",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 9,
+      "element_id": "fefcf18f86310c9cbe7c38a095f68458",
+      "coordinates": "CoordinatesMetadata(points=((141.73457449999998, 355.9146831666668), (141.73457449999998, 434.7136364444446), (804.1435546875, 434.7136364444446), (804.1435546875, 355.9146831666668)), system=<unstructured.documents.coordinates.PixelSpace object at 0x3902e3f20>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.644680",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf",
+      "detection_class_prob": 0.9370748996734619
+    }
+  },
+  {
+    "id": "Content_174",
+    "type": "ListItem",
+    "text": "14. Hoeksma HL, Van Den Ende CH, Ronday HK, Heering A, Breedveld FC. Comparison of the responsiveness of the Harris Hip Score with generic measures for hip function in osteoarthritis of the hip. Ann Rheum Dis. 2003;62:935–938.",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 9,
+      "element_id": "47d4c42887e8045fec19a0851383d136",
+      "coordinates": "CoordinatesMetadata(points=((141.7369267777777, 438.9077477222224), (141.7369267777777, 545.4235900555558), (805.7659912109375, 545.4235900555558), (805.7659912109375, 438.9077477222224)), system=<unstructured.documents.coordinates.PixelSpace object at 0x3902e1dc0>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.644686",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf",
+      "detection_class_prob": 0.9313234090805054
+    }
+  },
+  {
+    "id": "Content_175",
+    "type": "ListItem",
+    "text": "15. Howell JR, Garbuz DS, Duncan CP. Minimally invasive hip replacement: rationale, applied anatomy, and instrumentation. Orthop Clin North Am. 2004;35:107–118.",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 9,
+      "element_id": "39c63c3248ae9aa6b92c47b896ee6e7b",
+      "coordinates": "CoordinatesMetadata(points=((140.93699645996094, 549.6177013333336), (140.93699645996094, 628.4166546111113), (810.4443969726562, 628.4166546111113), (810.4443969726562, 549.6177013333336)), system=<unstructured.documents.coordinates.PixelSpace object at 0x3902e31d0>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.644692",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf",
+      "detection_class_prob": 0.9294758439064026
+    }
+  },
+  {
+    "id": "Content_176",
+    "type": "ListItem",
+    "text": "16. Kim YH. Comparison of primary total hip arthroplasties per- formed with a minimally invasive technique or a standard technique: a prospective and randomized study. J Arthroplasty. 2006;21:1092–1098.",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 9,
+      "element_id": "abb729ce9f56af5f6df924fd031ca312",
+      "coordinates": "CoordinatesMetadata(points=((141.73692677777774, 632.6107658888891), (141.73692677777774, 739.1266082222226), (809.2144775390625, 739.1266082222226), (809.2144775390625, 632.6107658888891)), system=<unstructured.documents.coordinates.PixelSpace object at 0x3902e3170>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.644698",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf",
+      "detection_class_prob": 0.9373170137405396
+    }
+  },
+  {
+    "id": "Content_177",
+    "type": "ListItem",
+    "text": "17. Laurence AS. Serum myoglobin and creatine kinase following surgery. Br J Anaesth. 2000;84:763–766.",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 9,
+      "element_id": "4944c8b63d3dd4f732afe9d8be9fdb57",
+      "coordinates": "CoordinatesMetadata(points=((141.73692677777774, 743.3207195000003), (141.73692677777774, 794.5603863333337), (806.2161254882812, 794.5603863333337), (806.2161254882812, 743.3207195000003)), system=<unstructured.documents.coordinates.PixelSpace object at 0x3902ecec0>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.644704",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf",
+      "detection_class_prob": 0.9123033285140991
+    }
+  },
+  {
+    "id": "Content_178",
+    "type": "ListItem",
+    "text": "18. Lin DH, Jan MH, Liu TK, Lin YF, Hou SM. Effects of antero- lateral minimally invasive surgery in total hip arthroplasty on hip muscle strength, walking speed, and functional score. J Arthro- plasty. 2007;22:1187–1192.",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 9,
+      "element_id": "975f9381ab7a66b12353bc34746559f5",
+      "coordinates": "CoordinatesMetadata(points=((141.7392790555555, 798.5968950000005), (141.7392790555555, 905.270339944445), (808.1688842773438, 905.270339944445), (808.1688842773438, 798.5968950000005)), system=<unstructured.documents.coordinates.PixelSpace object at 0x3902ecc80>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.644710",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf",
+      "detection_class_prob": 0.936367392539978
+    }
+  },
+  {
+    "id": "Content_179",
+    "type": "ListItem",
+    "text": "19. Nakamura S, Matsuda K, Arai N, Wakimoto N, Matsushita T. Mini-incision posterior approach for total hip arthroplasty. Int Orthop. 2004;28:214–217.",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 9,
+      "element_id": "a8004626f0445f9242d7a5bfc6b47188",
+      "coordinates": "CoordinatesMetadata(points=((141.7416313333332, 909.1424560546875), (141.7416313333332, 988.2634045000008), (805.9240112304688, 988.2634045000008), (805.9240112304688, 909.1424560546875)), system=<unstructured.documents.coordinates.PixelSpace object at 0x3902ecf80>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.644715",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf",
+      "detection_class_prob": 0.9321581721305847
+    }
+  },
+  {
+    "id": "Content_180",
+    "type": "ListItem",
+    "text": "20. Ogonda L, Wilson R, Archbold P, Lawlor M, Humphreys P, O’Brien S, Beverland D. A minimal-incision technique in total",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 9,
+      "element_id": "3f2f4a9cb53363751070850280c52124",
+      "coordinates": "CoordinatesMetadata(points=((141.74163133333315, 992.2999131666676), (141.74163133333315, 1043.6119384765625), (805.4174194335938, 1043.6119384765625), (805.4174194335938, 992.2999131666676)), system=<unstructured.documents.coordinates.PixelSpace object at 0x3902ed280>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.644721",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf",
+      "detection_class_prob": 0.9155631065368652
+    }
+  },
+  {
+    "id": "Content_181",
+    "type": "Text",
+    "text": "123",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 9,
+      "element_id": "49d9a03e44db2701d08f890b85e60317",
+      "coordinates": "CoordinatesMetadata(points=((145.66916666666665, 2028.8822222222223), (145.66916666666665, 2070.393333333333), (256.2962777777778, 2070.393333333333), (256.2962777777778, 2028.8822222222223)), system=<unstructured.documents.coordinates.PixelSpace object at 0x3902ed400>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.644727",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf"
+    }
+  },
+  {
+    "id": "Content_182",
+    "type": "Text",
+    "text": "Clinical Orthopaedics and Related Research1",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 9,
+      "element_id": "6d80941f0a54213fcea406de86963771",
+      "coordinates": "CoordinatesMetadata(points=((1069.2894523888888, 85.13788555555568), (1069.2894523888888, 116.12805388888887), (1511.8144444444445, 116.12805388888887), (1511.8144444444445, 85.13788555555568)), system=<unstructured.documents.coordinates.PixelSpace object at 0x3170b4d70>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.644733",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf"
+    }
+  },
+  {
+    "id": "Content_183",
+    "type": "NarrativeText",
+    "text": "hip arthroplasty does not improve early postoperative outcomes: a prospective, randomized, controlled trial. J Bone Joint Surg Am. 2005;87:701–710.",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 9,
+      "element_id": "7eb65e81472c87fe0c7590f293ec7d98",
+      "coordinates": "CoordinatesMetadata(points=((890.3455200195312, 162.22342638889003), (890.3455200195312, 241.02237966666783), (1518.1346435546875, 241.02237966666783), (1518.1346435546875, 162.22342638889003)), system=<unstructured.documents.coordinates.PixelSpace object at 0x3902d2660>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.644739",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf",
+      "detection_class_prob": 0.9327566027641296
+    }
+  },
+  {
+    "id": "Content_184",
+    "type": "ListItem",
+    "text": "21. Sarmiento A, Ebramzadeh E, Gogan WJ, McKellop HA. Cup containment and orientation in cemented total hip arthroplasties. J Bone Joint Surg Br. 1990;72:996–1002.",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 9,
+      "element_id": "f652355ca698f970cde3bbe17dd8c810",
+      "coordinates": "CoordinatesMetadata(points=((850.4005960555555, 245.2164909444456), (850.4005960555555, 324.01544422222344), (1515.9393310546875, 324.01544422222344), (1515.9393310546875, 245.2164909444456)), system=<unstructured.documents.coordinates.PixelSpace object at 0x3172106e0>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.644745",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf",
+      "detection_class_prob": 0.935180127620697
+    }
+  },
+  {
+    "id": "Content_185",
+    "type": "ListItem",
+    "text": "22. Sculco TP. Minimally invasive total hip arthroplasty: in the afﬁrmative. J Arthroplasty. 2004;19(4 suppl 1):78–80.",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 9,
+      "element_id": "117598274b238556c7922e85bb304325",
+      "coordinates": "CoordinatesMetadata(points=((850.4005960555553, 328.2095555000012), (850.4005960555553, 379.44922233333466), (1514.77734375, 379.44922233333466), (1514.77734375, 328.2095555000012)), system=<unstructured.documents.coordinates.PixelSpace object at 0x3902e23f0>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.644751",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf",
+      "detection_class_prob": 0.9132278561592102
+    }
+  },
+  {
+    "id": "Content_186",
+    "type": "ListItem",
+    "text": "23. Sculco TP, Jordan LC, Walter WL. Minimally invasive total hip arthroplasty: the Hospital for Special Surgery experience. Orthop Clin North Am. 2004;35:137–142.",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 9,
+      "element_id": "61fbf30715be69714f838ca086352c7f",
+      "coordinates": "CoordinatesMetadata(points=((850.4005960555552, 383.4857310000012), (850.4005960555552, 462.44228688889024), (1517.275634765625, 462.44228688889024), (1517.275634765625, 383.4857310000012)), system=<unstructured.documents.coordinates.PixelSpace object at 0x3902e07a0>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.644757",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf",
+      "detection_class_prob": 0.9313663840293884
+    }
+  },
+  {
+    "id": "Content_187",
+    "type": "ListItem",
+    "text": "24. Sellers RG, Lyles D, Dorr LD. The effect of pelvic rotation on alpha and theta angles in total hip arthroplasty. Contemp Orthop. 1988;17:67–70.",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 9,
+      "element_id": "afcc4119e9f0b59046eabb81730665b8",
+      "coordinates": "CoordinatesMetadata(points=((850.4005960555552, 466.636398166668), (850.4005960555552, 545.4353514444458), (1516.154052734375, 545.4353514444458), (1516.154052734375, 466.636398166668)), system=<unstructured.documents.coordinates.PixelSpace object at 0x3902e1f10>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.644763",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf",
+      "detection_class_prob": 0.9322026968002319
+    }
+  },
+  {
+    "id": "Content_188",
+    "type": "ListItem",
+    "text": "25. Teet JS, Skinner HB, Khoury L. The effect of the ‘‘mini’’ incision in total hip arthroplasty on component position. J Arthroplasty. 2006;21:503–507.",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 9,
+      "element_id": "d55bc1e4c48330b2a8c6a9192680af46",
+      "coordinates": "CoordinatesMetadata(points=((850.4005960555552, 549.6294627222236), (850.4005960555552, 628.4284160000014), (1515.0360107421875, 628.4284160000014), (1515.0360107421875, 549.6294627222236)), system=<unstructured.documents.coordinates.PixelSpace object at 0x3902e1670>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.644769",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf",
+      "detection_class_prob": 0.9309171438217163
+    }
+  },
+  {
+    "id": "Content_189",
+    "type": "ListItem",
+    "text": "26. Wall SJ, Mears SC. Analysis of published evidence on minimally invasive total hip arthroplasty. J Arthroplasty. 2008;23(7 suppl): 55–58.",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 9,
+      "element_id": "22d021a1dcaaf4fcc293fe0b3561d7a3",
+      "coordinates": "CoordinatesMetadata(points=((850.4005960555552, 632.6225272777792), (850.4005960555552, 711.421480555557), (1513.7376708984375, 711.421480555557), (1513.7376708984375, 632.6225272777792)), system=<unstructured.documents.coordinates.PixelSpace object at 0x3902e2690>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.644775",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf",
+      "detection_class_prob": 0.9305053353309631
+    }
+  },
+  {
+    "id": "Content_190",
+    "type": "ListItem",
+    "text": "27. Ware JE Jr, Kosinski M, Bayliss MS, McHorney CA, Rogers WH, Raczek A. Comparison of methods for the scoring and statistical analysis of SF-36 health proﬁle and summary mea- sures: summary of results from the Medical Outcomes Study. Med Care. 1995;33(4 suppl):AS264–AS279.",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 9,
+      "element_id": "227ec3318202897046db04a906560f30",
+      "coordinates": "CoordinatesMetadata(points=((850.4005960555552, 715.6155918333347), (850.4005960555552, 849.8483232222238), (1513.36279296875, 849.8483232222238), (1513.36279296875, 715.6155918333347)), system=<unstructured.documents.coordinates.PixelSpace object at 0x3902ec680>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.644781",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf",
+      "detection_class_prob": 0.9330174922943115
+    }
+  },
+  {
+    "id": "Content_191",
+    "type": "ListItem",
+    "text": "28. Woolson ST, Hartford JM, Sawyer A. Results of a method of leg- length equalization for patients undergoing primary total hip replacement. J Arthroplasty. 1999;14:159–164.",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 9,
+      "element_id": "72f76b4abf1ceac1a4b1b0bdd87f5072",
+      "coordinates": "CoordinatesMetadata(points=((850.400596055555, 854.0424345000017), (850.400596055555, 932.8413877777796), (1515.531005859375, 932.8413877777796), (1515.531005859375, 854.0424345000017)), system=<unstructured.documents.coordinates.PixelSpace object at 0x3902ec740>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.644786",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf",
+      "detection_class_prob": 0.9253294467926025
+    }
+  },
+  {
+    "id": "Content_192",
+    "type": "ListItem",
+    "text": "29. Woolson ST, Mow CS, Syquia JF, Lannin JV, Schurman DJ. Comparison of primary total hip replacements performed with a standard incision or a mini-incision. J Bone Joint Surg Am. 2004; 86:1353–1358.",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": 9,
+      "element_id": "f4391d1375b1372666733fe1db407a20",
+      "coordinates": "CoordinatesMetadata(points=((850.400596055555, 937.0354990555575), (850.400596055555, 1043.551341388891), (1513.5819091796875, 1043.551341388891), (1513.5819091796875, 937.0354990555575)), system=<unstructured.documents.coordinates.PixelSpace object at 0x3902ed100>)",
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.644792",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf",
+      "detection_class_prob": 0.9372075796127319
+    }
+  },
+  {
+    "id": "Content_193",
+    "type": "PageBreak",
+    "text": "",
+    "metadata": {
+      "source": "/Users/kunalgoswami/Documents/GitHub/MyCodes/RAG_PDF_GH_Share/content/Content.pdf",
+      "page_number": null,
+      "element_id": "59e6fb17b3f7c30871a3f571919a6dc1",
+      "coordinates": null,
+      "file_name": "Content.pdf",
+      "extraction_timestamp": "2025-08-31T11:18:15.644799",
+      "filename": "Content.pdf",
+      "filetype": "application/pdf"
+    }
+  }
+]

@@ -1,0 +1,7 @@
+2025-08-10 14:01:53,593 - __main__ - INFO - Parsing XML file: /Users/kunalgoswami/Documents/GitHub/MyCodes/XML_to_XLS/New_Codes/input_old_2.xml
+2025-08-10 14:01:53,593 - __main__ - INFO - Successfully parsed XML with root tag: LogPolicies
+2025-08-10 14:01:53,593 - __main__ - INFO - Converting XML to DataFrame
+2025-08-10 14:01:53,598 - __main__ - INFO - Created 1 DataFrame(s)
+2025-08-10 14:01:53,598 - __main__ - INFO - Saving to Excel file: /Users/kunalgoswami/Documents/GitHub/MyCodes/XML_to_XLS/New_Codes/input_old_2.xlsx
+2025-08-10 14:01:53,608 - __main__ - INFO - Excel file saved successfully: /Users/kunalgoswami/Documents/GitHub/MyCodes/XML_to_XLS/New_Codes/input_old_2.xlsx
+2025-08-10 14:01:53,608 - __main__ - INFO - Conversion complete: 1 sheets, 2 total rows
